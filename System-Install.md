@@ -96,6 +96,7 @@ This section describes the actions needed to prep a system for independent boot:
     - Then edit `/boot/EFI/refind/refind.conf` and comment out the lines at the bottom
     - Take note of your system and boot partition's UUIDs on the list for later usage
     - Make a boot stanza with this format:
+        - The `cryptdevice` kernel option is necessary to decrypt the disk on startup
 ```
 menuentry "Arch Linux" {
     icon /EFI/refind/icons/os_arch.png
