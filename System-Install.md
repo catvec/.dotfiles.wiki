@@ -112,4 +112,6 @@ menuentry "Arch Linux" {
     }
 }
 ```
-- Reboot with `reboot`
+- Reboot
+    - Exit the arch-chroot session with `exit`
+    - Reboot with `reboot`
