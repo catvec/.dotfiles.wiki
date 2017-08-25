@@ -57,6 +57,12 @@ This section describes the actions needed to prep a system for independent boot:
 - Chroot into your new system
     - With the command `arch-chroot /mnt`
     - Run all other commands from this section in this arch-chroot session
+- Setup users
+    - Set root password with the command `passwd`
+    - Add a personal user:
+        - First create with `useradd -m -G wheel -s /bin/bash <user>`
+        - Then set the user password with `passwd <user>`
+        - Give the user sudoer power with by editing the sudoers file (With the command `visudo`) to contain the entry: `<user> ALL=(ALL) ALL`
 - Set timezone
     - With `ln -sf /usr/share/zoneinfo/Region/City /etc/localtime`
         - So for me its `ln -sf /usr/share/zoneinfo/America/New_York /etc/localtime` right now
@@ -65,3 +71,44 @@ This section describes the actions needed to prep a system for independent boot:
     - Edit the `/etc/locale.gen` file and uncomment the line that says `en_US.UTF-8 UTF-8`
     - Then run `locale-gen`
     - Then in `/etc/locale.conf` set `LANG=en_US.UTF-8`
+    - Set you keyboard layout in `/etc/vconsole.conf` by setting `KEYMAP=de-latin1`
+- Set hostname
+    - Set your hostname in `/etc/hostname`
+    - Add your hostname to the `/etc/hosts` file with `127.0.1.1       hostname.localdomain hostname`
+- Setup connection manager
+    - Install the required packages with `pacman -S connman wpa_supplicant bluez`
+        - This installs the Connman connection manager, wifi wpa authentication support, and Bluetooth support
+    - Enable the connman service with `systemctl enable connman.service`
+- Configure initramfs
+    - Edit the `/etc/mkinitcpio.conf` file `HOOKS` property to have these parameters needed for disk encryption:
+        - `HOOKS="... **keyboard keymap** block **encrypt** ... filesystems ..."`
+        - Be sure to remove the `keyboard` item that is after the `block` item by default
+    - Edit the `/etc/mkinitcpio.d/linux.preset` to ensure both the initramfs and vmlinuz-linux files are put in the `/boot` directory
+    - Generate the new initramfs via `mkinitcpio -p linux`
+- Check if the refind bootloader is installed
+    - Look in the boot directory for a `refind` directory: `/boot/EFI/refind`
+    - Or a `refind.conf` file: `/boot/EFI/refind/refind.conf`
+    - Or a `refind_linux.conf` file: `/boot/refind_linux.conf`
+    - If these files are missing the refind bootloader must be installed
+    - Install the `refind-efi` package and run `refind-install`, [more instructions here](https://wiki.archlinux.org/index.php/REFInd)
+- Add a refind boot stanza
+    - Append partition uuid's to your `refind.conf` file for easier editting: `ls -l /dev/disk/by-uuid >> /boot/EFI/refind/refind.conf`
+    - Then edit `/boot/EFI/refind/refind.conf` and comment out the lines at the bottom
+    - Take note of your system and boot partition's UUIDs on the list for later usage
+    - Make a boot stanza with this format:
+```
+menuentry "Arch Linux" {
+    icon /EFI/refind/icons/os_arch.png
+    volume "<Boot partition UUID>"
+    loader /vmlinuz-linux
+    initrd /initramfs-linux.img
+    options "cryptdevice=UUID=<System partition UUID>:cryptroot root=/dev/mapper/cryptroot rw add_efi_memmap"
+    submenuentry "Boot using fallback initramfs" {
+        initrd /initramfs-linux-fallback.img
+    }
+    submenuentry "Boot to terminal" {
+        add_options "systemd.unit=multi-user.target"
+    }
+}
+```
+- Reboot with `reboot`
