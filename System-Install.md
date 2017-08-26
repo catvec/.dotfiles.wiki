@@ -6,6 +6,7 @@ This page describes the steps necessary to setup a system from scratch
 - [Disk Prep](#disk-prep)
 - [Install Base](#install-base)
 - [System Prep](#system-prep)
+- [User Setup](#user-setup)
 
 # Setup
 First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media). Then boot from the USB and perform the following actions.
@@ -120,3 +121,18 @@ menuentry "Arch Linux" {
     - Exit the arch-chroot session with `exit`
     - Unmount with `umount -R /mnt`
     - Reboot with `reboot`
+
+# User Setup
+This section contains the steps necessary to setup a user account with wifi, a good console, editor, and wm.
+
+- Connect to wifi with connman
+    - Enable wifi with `connmanctl enable wifi`
+    - Confirm enabled with `connmanctl status`
+    - Scan for wifi with `connmanctl scan wifi`
+    - List networks with `connmanctl services`
+        - Make note of the name of the service for your desired wifi network
+    - Run the next commands in the connman interactive shell, launch via `connmanctl`
+    - Turn on auth agent with `agent on`
+    - Connect to the network with `connect <Service name>`
+    - Exit connman interactive shell with `exit`
+    - Test wifi connectivity after 5 seconds wit `ping google.com`
