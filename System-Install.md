@@ -136,3 +136,22 @@ This section contains the steps necessary to setup a user account with wifi, a g
     - Connect to the network with `connect <Service name>`
     - Exit connman interactive shell with `exit`
     - Test wifi connectivity after 5 seconds wit `ping google.com`
+- Setup Git
+    - Install Git and OpenSSH (For key pairs) with `pacman -S git openssh`
+    - Generate a key par with `ssh-keygen -t ed25519`
+    - We will add this new key once we have a WM setup
+- Install aura, and aur repository helper
+    - Make a `bin` directory at `$HOME/Documents/bin/`
+    - Go into this new directory and download aura with `git clone https://aur.archlinux.org/aura-bin.git`
+    - Cd into `aura-bin` directory, run `makepkg -si`
+    - The `aura` command will now be available, install aur packages with `aura -A <Package name>`
+- Install Zsh
+    - Install the `zsh` package with `pacman -S zsh`
+    - Make default shell with `chsh -s $(which zsh)`
+    - Install zshconf with `git clone git@github.com:Noah-Huppert/zshconf $HOME/.config/zshconf`
+    - Install Homeshick with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`
+    - Download dotfiles with homeshick: `homeshick clone https://github.com/Noah-Huppert/.dotfiles.git`
+    - Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`
+- 
+
+- Add the new key [to GitHub](https://github.com/settings/keys)
