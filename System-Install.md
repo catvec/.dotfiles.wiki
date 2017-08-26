@@ -118,4 +118,5 @@ menuentry "Arch Linux" {
 ```
 - Reboot
     - Exit the arch-chroot session with `exit`
+    - Unmount with `umount -R /mnt`
     - Reboot with `reboot`
