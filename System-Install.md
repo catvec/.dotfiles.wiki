@@ -60,6 +60,7 @@ This section describes the actions needed to prep a system for independent boot:
 - Chroot into your new system
     - With the command `arch-chroot /mnt`
     - Run all other commands from this section in this arch-chroot session
+- Install vim with `pacman -S vim`
 - Setup users
     - Set root password with the command `passwd`
     - Add a personal user:
