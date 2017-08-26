@@ -76,7 +76,6 @@ This section describes the actions needed to prep a system for independent boot:
     - Edit the `/etc/locale.gen` file and uncomment the line that says `en_US.UTF-8 UTF-8`
     - Then run `locale-gen`
     - Then in `/etc/locale.conf` set `LANG=en_US.UTF-8`
-    - Set you keyboard layout in `/etc/vconsole.conf` by setting `KEYMAP=de-latin1`
 - Set hostname
     - Set your hostname in `/etc/hostname`
     - Add your hostname to the `/etc/hosts` file with `127.0.1.1       hostname.localdomain hostname`
