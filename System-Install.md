@@ -34,6 +34,9 @@ This section contains instructions for preparing an encrypted disk. While still 
     - Mount the dm-crypt container with `mount /dev/mapper/cryptroot /mnt`
 - Mount the boot partition
     - Create a mount point in our root file system with `mkdir /mnt/boot` 
+    - Unmount our dm-crypt container with `umount /mnt` and close the container with `cryptsetup close cryptroot`
+    - Then to test if we set it up correctly open and mount the container again with `cryptsetup open /dev/sdXY cryptroot` and `mount /dev/mapper/cryptroot /mnt`
+    - Check that our boot directory is there with `ls /mnt`
     - Mount the boot partition with `mount /dev/sdXZ /mnt/boot
         - Where `/dev/sdXZ` is your boot partition
 
