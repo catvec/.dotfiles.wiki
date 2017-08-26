@@ -116,6 +116,7 @@ menuentry "Arch Linux" {
     }
 }
 ```
+- Install Intel Microcode with: `pacman -S intel-ucode`
 - Reboot
     - Exit the arch-chroot session with `exit`
     - Unmount with `umount -R /mnt`
