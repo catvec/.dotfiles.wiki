@@ -138,8 +138,27 @@ This section contains the steps necessary to setup a user account with wifi, a g
     - Test wifi connectivity after 5 seconds wit `ping google.com`
 - Setup Git
     - Install Git and OpenSSH (For key pairs) with `pacman -S git openssh`
-    - Generate a key par with `ssh-keygen -t ed25519`
-    - We will add this new key once we have a WM setup
+    - Generate a key pair with `ssh-keygen -t ed25519`
+    - We will do more with this key pair later
+- Setup GnuPG (GPG)
+    - Install the gnupg package with `pacman -S gnupg`
+    - Generate a new key with `gpg --full-gen-key --expert`
+         - Make a `(9) ECC and ECC` key
+         - Select `(1) Curve 25519`
+         - Set key to expire in 1 year with `1y`
+         - Save calendar event with notification 2 weeks before, a week before, a day before, and 1 hour before about gpg key expiration
+         - Provide name
+         - Provide primary email address
+         - Put a comment
+             - Typically I include identifiers such as `Primary` and `Secure` separated by commas
+         - Enter passphrase
+         - If you would like to add more email addresses
+             - Edit key in gpg interactive mode enter `gpg --edit-key <first email>`
+             - Enter the following commands into gpg interactive mode
+             - `adduid`
+                 - Enter all the same information, except for with a new email address
+             - `quit` ans save changes
+             - We will configure git with this gpg key later
 - Install aura, and aur repository helper
     - Make a `bin` directory at `$HOME/Documents/bin/`
     - Go into this new directory and download aura with `git clone https://aur.archlinux.org/aura-bin.git`
@@ -152,6 +171,10 @@ This section contains the steps necessary to setup a user account with wifi, a g
     - Install Homeshick with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`
     - Download dotfiles with homeshick: `homeshick clone https://github.com/Noah-Huppert/.dotfiles.git`
     - Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`
-- 
+    - Add your new Git ssh key to the ssh-agent with `ssh-add ~/.ssh/id_ed25519`
+- Install Xorg with `pacman -S xorg-server xorg-xinit`
+- Instal bspwm
+    - Install the `bspwm` and `sxhkd` packages with `pacman -S bspwm sxhkd`
+    - Create an `~/.xinitrc` file with the contents `sxhkd & exec bspwm`
 
 - Add the new key [to GitHub](https://github.com/settings/keys)
