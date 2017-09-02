@@ -61,7 +61,7 @@ This section describes the actions needed to prep a system for independent boot:
 - Chroot into your new system
     - With the command `arch-chroot /mnt`
     - Run all other commands from this section in this arch-chroot session
-- Install vim with `pacman -S vim`
+- Install Neovim with `pacman -S neovim`
 - Setup users
     - Set root password with the command `passwd`
     - Add a personal user:
@@ -167,9 +167,14 @@ This section contains the steps necessary to setup a user account with wifi, a g
 - Install Zsh
     - Install the `zsh` package with `pacman -S zsh`
     - Make default shell with `chsh -s $(which zsh)`
-    - Install zshconf with `git clone git@github.com:Noah-Huppert/zshconf $HOME/.config/zshconf`
-    - Install Homeshick with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`
+- Install Dotfiles
+    - Install [zshconf](https://github.com/Noah-Huppert/zshconf)
+        - With `git clone git@github.com:Noah-Huppert/zshconf $HOME/.config/zshconf`
+    - Install [Homeshick](https://github.com/andsens/homeshick)
+        - with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`
     - Download dotfiles with homeshick: `homeshick clone https://github.com/Noah-Huppert/.dotfiles.git`
+    - Install Vim plugin manager Vundle
+        - With `git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim`
     - Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`
     - Add your new Git ssh key to the ssh-agent with `ssh-add ~/.ssh/id_ed25519`
 - Install Xorg with `pacman -S xorg-server xorg-xinit`
