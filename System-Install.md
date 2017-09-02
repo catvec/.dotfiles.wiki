@@ -2,14 +2,23 @@
 This page describes the steps necessary to setup a system from scratch
 
 # Table Of Contents
+- [Overview](#overview)
 - [Setup](#setup)
 - [Disk Prep](#disk-prep)
 - [Install Base](#install-base)
 - [System Prep](#system-prep)
 - [User Setup](#user-setup)
 
+# Overview
+This page documents the steps necessary to install and setup Arch linux to my content. These steps condense and combine many different Arch Linux Wiki guides. Each section references the source material which the steps were derived from.  
+
+The steps described are meant to be completed in order. 
+
 # Setup
-First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media). Then boot from the USB and perform the following actions.
+This section details the steps which must be taken before installation. Actions in the following section were sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide).
+
+## Create Arch Installation Media
+First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media). Then boot from the USB and perform the following actions.  
 
 ## Connect to internet
 Run `wifi-menu` and input wifi network information. Wait 5 seconds, then run `ping google.com` to see if we are connected to the internet.
@@ -18,7 +27,12 @@ Run `wifi-menu` and input wifi network information. Wait 5 seconds, then run `pi
 Run `timedatectl set-ntp true`. Check status with `timedatectl status`.
 
 # Disk Prep
-This section contains instructions for preparing an encrypted disk. While still in the Arch ISO USB:
+This section contains instructions for preparing an encrypted disk. Complete these actions while still in the Arch ISO USB.  
+
+These actions were sourced from several Arch Linux Wiki pages:
+
+- [dm-crypt drive preparation](https://wiki.archlinux.org/index.php/Dm-crypt/Drive_preparation#dm-crypt_specific_methods)
+- [dm-crypt encrypting a filesystem](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Simple_partition_layout_with_LUKS)
 
 ## Identify partition to install system
 List disks and partitions with `fdisk -l` or `lsblk -f`. Remember the `/dev/sdXY` name of the partition, instructions will contain the placeholder value `sdXY`.
@@ -48,7 +62,9 @@ Check that our boot directory is there with `ls /mnt`.
 Mount the boot partition with `mount /dev/sdXZ /mnt/boot. Where `/dev/sdXZ` is your boot partition.
 
 # Install Base
-This section install the base package contents onto your new system. Complete the following actions:
+This section contains instructions on how to install the basic components of Arch linux.  
+
+Actions were sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide).
 
 - Select best mirrors
     - Edit the `/etc/pacman.d/mirrorlist` file on the Arch ISO USB
@@ -62,7 +78,9 @@ This section install the base package contents onto your new system. Complete th
     - Generate an fstab file for the newly installed system with `genfstab -U /mnt >> /mnt/etc/fstab`
 
 # System Prep
-This section describes the actions needed to prep a system for independent boot:
+This section describes the actions needed to prep a system for independent boot.  
+
+Actions for this section were partially sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide). 
 
 - Chroot into your new system
     - With the command `arch-chroot /mnt`
