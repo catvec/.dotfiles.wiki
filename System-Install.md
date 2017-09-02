@@ -11,35 +11,41 @@ This page describes the steps necessary to setup a system from scratch
 # Setup
 First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media). Then boot from the USB and perform the following actions.
 
-- Connect to internet
-    - Run `wifi-menu` and input wifi network information
-    - Wait 5 seconds, then run `ping google.com` to see if we are connected to the internet
-- Update system clock
-    - Run `timedatectl set-ntp true`
-    - Check status with `timedatectl status`
+## Connect to internet
+Run `wifi-menu` and input wifi network information. Wait 5 seconds, then run `ping google.com` to see if we are connected to the internet.
+
+## Update system clock
+Run `timedatectl set-ntp true`. Check status with `timedatectl status`.
 
 # Disk Prep
 This section contains instructions for preparing an encrypted disk. While still in the Arch ISO USB:
 
-- Identify partition to install system
-    - List disks and partitions with `fdisk -l` or `lsblk -f`
-    - Remember the `/dev/sdXY` name of the partition, instructions will contain the placeholder value `sdXY`
-- Securely erase the partition
-    - Run `cryptsetup open --type plain /dev/sdXY container --key-file /dev/random` to create a temporary dm-crypt container in our partition
-    - Erase the contents of this temporary dm-crypt container with `dd if=/dev/zero of=/dev/mapper/container status=progress bs=1M`
-    - Close temporary container with `cryptsetup close container`
-- Create a dm-crypt luks container
-    - Create a new permanent dm-crypt luks container with `cryptsetup -y -v luksFormat /dev/sdXY`
-    - Open the new container with `cryptsetup open /dev/sdXY cryptroot`
-    - Make an ext4 partition inside the dm-crypt container with `mkfs.ext4 /dev/mapper/cryptroot`
-    - Mount the dm-crypt container with `mount /dev/mapper/cryptroot /mnt`
-- Mount the boot partition
-    - Create a mount point in our root file system with `mkdir /mnt/boot` 
-    - Unmount our dm-crypt container with `umount /mnt` and close the container with `cryptsetup close cryptroot`
-    - Then to test if we set it up correctly open and mount the container again with `cryptsetup open /dev/sdXY cryptroot` and `mount /dev/mapper/cryptroot /mnt`
-    - Check that our boot directory is there with `ls /mnt`
-    - Mount the boot partition with `mount /dev/sdXZ /mnt/boot
-        - Where `/dev/sdXZ` is your boot partition
+## Identify partition to install system
+List disks and partitions with `fdisk -l` or `lsblk -f`. Remember the `/dev/sdXY` name of the partition, instructions will contain the placeholder value `sdXY`.
+
+## Securely erase the partition
+Run `cryptsetup open --type plain /dev/sdXY container --key-file /dev/random` to create a temporary dm-crypt container in our partition.  
+
+Erase the contents of this temporary dm-crypt container with `dd if=/dev/zero of=/dev/mapper/container status=progress bs=1M`.  
+
+Close temporary container with `cryptsetup close container`.
+
+## Create a dm-crypt luks container
+Create a new permanent dm-crypt luks container with `cryptsetup -y -v luksFormat /dev/sdXY`.  
+Open the new container with `cryptsetup open /dev/sdXY cryptroot`.  
+
+Make an ext4 partition inside the dm-crypt container with `mkfs.ext4 /dev/mapper/cryptroot`.  
+Mount the dm-crypt container with `mount /dev/mapper/cryptroot /mnt`
+
+## Mount the boot partition
+Create a mount point in our root file system with `mkdir /mnt/boot`.  
+
+Unmount our dm-crypt container with `umount /mnt` and close the container with `cryptsetup close cryptroot`.  
+
+Then to test if we set it up correctly open and mount the container again with `cryptsetup open /dev/sdXY cryptroot` and `mount /dev/mapper/cryptroot /mnt`.  
+Check that our boot directory is there with `ls /mnt`.  
+
+Mount the boot partition with `mount /dev/sdXZ /mnt/boot. Where `/dev/sdXZ` is your boot partition.
 
 # Install Base
 This section install the base package contents onto your new system. Complete the following actions:
