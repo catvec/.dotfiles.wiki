@@ -10,15 +10,18 @@ This page describes the steps necessary to setup a system from scratch
 - [User Setup](#user-setup)
 
 # Overview
-This page documents the steps necessary to install and setup Arch linux to my content. These steps condense and combine many different Arch Linux Wiki guides. Each section references the source material which the steps were derived from.  
+This page documents the steps necessary to install and setup my Dell XPS 13 (9350) with Arch Linux. 
 
-The steps described are meant to be completed in order. 
+These steps condense and combine many different Arch Linux Wiki guides. Each section references the source material which the steps were derived from.  
 
 # Setup
 This section details the steps which must be taken before installation. Actions in the following section were sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide).
 
 ## Create Arch Installation Media
-First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media). Then boot from the USB and perform the following actions.  
+First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media).  
+
+Next disable the secure boot feature in your BIOS settings.  
+Then boot from the USB and perform the following actions.  
 
 ## Connect to internet
 Run `wifi-menu` and input wifi network information. Wait 5 seconds, then run `ping google.com` to see if we are connected to the internet.
@@ -176,8 +179,19 @@ menuentry "Arch Linux" {
 
 The `cryptdevice` kernel option is necessary to decrypt the disk on startup.
 
-## Install Intel Microcode
+## Dell XPS 13 specific setup
+This sub section provides the steps necessary to tweak Arch Linux so it runs as smoothly as possible on the XPS 13.  
+
+Steps in this section were sourced from the [Arch Wiki Dell XPS 13 (9350)](https://wiki.archlinux.org/index.php/Dell_XPS_13_(9350)) wiki page.
+
+### Install Intel Microcode
 With `pacman -S intel-ucode`.
+
+### Update BIOS
+Check the [Dell XPS 13 (9350) Support Update page](http://www.dell.com/support/home/us/en/04/product-support/product/xps-13-9350-laptop/drivers/advanced#headerBI) for BIOS updates.  
+
+If there are any updates that you have not installed, download the update binary and place it in `/boot/EFI`.  
+When it is time to reboot you must take an additional step to install this update.
 
 ## Reboot
 Exit the arch-chroot session with `exit`.  
@@ -185,6 +199,13 @@ Exit the arch-chroot session with `exit`.
 Unmount with `umount -R /mnt`.  
 
 Reboot with `reboot`.
+
+### BIOS Updates
+If you downloaded a BIOS update in one of the previous steps additional actions must be taken to install it.  
+
+As soon as your computer starts turning on again start tapping F12 quickly. This will open the boot menu. If you see the refind bootloader screen or any OS appears then restart and try again.  
+
+Once in the boot menu choose the BIOS Update option.
 
 # User Setup
 This section contains the steps necessary to setup a user account with wifi, a good console, editor, and wm.
