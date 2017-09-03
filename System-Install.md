@@ -15,12 +15,18 @@ This page documents the steps necessary to install and setup my Dell XPS 13 (935
 These steps condense and combine many different Arch Linux Wiki guides. Each section references the source material which the steps were derived from.  
 
 # Setup
-This section details the steps which must be taken before installation. Actions in the following section were sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide).
+This section details the steps which must be taken before installation. Actions in the following section were sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide). Additionally some BIOS setup best practices were found on the [Arch Wiki Dell XPS 13 (9350) wiki page](https://wiki.archlinux.org/index.php/Dell_XPS_13_(9350)).
 
 ## Create Arch Installation Media
 First [download and create an Arch installation ISO](https://wiki.archlinux.org/index.php/USB_flash_installation_media).  
 
-Next disable the secure boot feature in your BIOS settings.  
+## BIOS Setup
+A few BIOS options must be tweaked to ensure Arch runs smoothly. These steps are generally useful for any device.  
+
+First boot into BIOS setup. On the Dell XPS 13 (9350) quickly tap the F2 key to enter BIOS setup. This can also been done via the F12 key, which will bring up a one time boot menu.
+
+First disable the secure boot feature in your BIOS settings.  
+Set the SATA controller to `AHCI` (Or `off` if unavailable).  
 Then boot from the USB and perform the following actions.  
 
 ## Connect to internet
@@ -180,7 +186,9 @@ menuentry "Arch Linux" {
 The `cryptdevice` kernel option is necessary to decrypt the disk on startup.
 
 ## Update firmware
-The Linux Vendor Firmware Service (LVFS) is used to get the latest firmware updates. Install the fwupd community package with `aura -A fwupd` to access this functionality. 
+The Linux Vendor Firmware Service (LVFS) is used to get the latest firmware updates. Installation and usage information was sourced from the [fwupd repository](https://github.com/hughsie/fwupd#basic-usage-flow-command-line).  
+
+Install the fwupd package with `pacman -s fwupd` to access this functionality. 
 
 Use `fwupdmgr` to update firmware. First list the devices it detects with `fwupdmgr get-devices`.  
 Then download the latest LVFS metadata via `fwupdmgr refresh`.  
@@ -191,7 +199,7 @@ Finally download and apply these updates with `fwupdmgr update`. Some updates ma
 ## Dell XPS 13 specific setup
 This sub section provides the steps necessary to tweak Arch Linux so it runs as smoothly as possible on the XPS 13.  
 
-Steps in this section were sourced from the [Arch Wiki Dell XPS 13 (9350)](https://wiki.archlinux.org/index.php/Dell_XPS_13_(9350)) wiki page.
+Steps in this section were sourced from the [Arch Wiki Dell XPS 13 (9350) wiki page](https://wiki.archlinux.org/index.php/Dell_XPS_13_(9350)).
 
 ### Install Intel Microcode
 With `pacman -S intel-ucode`.
