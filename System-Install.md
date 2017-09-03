@@ -66,62 +66,95 @@ This section contains instructions on how to install the basic components of Arc
 
 Actions were sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide).
 
-- Select best mirrors
-    - Edit the `/etc/pacman.d/mirrorlist` file on the Arch ISO USB
-    - This file is a list of all pacman package mirror servers, sorted by speed when the Arch ISO was created
-    - Reorganize it so the top 10 mirrors in your country are at the top despite what their score is
-- Install base packages
-    - With the command `pacstrap /mnt base base-devel`
-        - If your boot partition already has a file named `vmlinuz-linux` at the root, remove this file before running the command
-        - As pacstrap will attempt to replace this file
-- Fstab
-    - Generate an fstab file for the newly installed system with `genfstab -U /mnt >> /mnt/etc/fstab`
+## Select best mirrors
+Edit the `/etc/pacman.d/mirrorlist` file on the Arch ISO USB. This file is a list of all pacman package mirror servers, sorted by speed when the Arch ISO was created.  
+
+Reorganize it so the top 10 mirrors in your country are at the top despite what their score is.
+
+## Install base packages
+With the command `pacstrap /mnt base base-devel`.  
+
+If your boot partition already has a file named `vmlinuz-linux` at the root, remove this file before running the command. As pacstrap will attempt to replace this file.
+
+## Fstab
+Generate an fstab file for the newly installed system with `genfstab -U /mnt >> /mnt/etc/fstab`.
 
 # System Prep
 This section describes the actions needed to prep a system for independent boot.  
 
 Actions for this section were partially sourced from the [Arch Linux Wiki Installation Guide](https://wiki.archlinux.org/index.php/installation_guide). 
 
-- Chroot into your new system
-    - With the command `arch-chroot /mnt`
-    - Run all other commands from this section in this arch-chroot session
-- Install Neovim with `pacman -S neovim`
-- Setup users
-    - Set root password with the command `passwd`
-    - Add a personal user:
-        - First create with `useradd -m -G wheel -s /bin/bash <user>`
-        - Then set the user password with `passwd <user>`
-        - Give the user sudoer power with by editing the sudoers file (With the command `visudo`) to contain the entry: `<user> ALL=(ALL) ALL`
-- Set timezone
-    - With `ln -sf /usr/share/zoneinfo/Region/City /etc/localtime`
-        - So for me its `ln -sf /usr/share/zoneinfo/America/New_York /etc/localtime` right now
-    - Make sure the system clock is up to date with `hwclock --systohc`
-- Locale setup
-    - Edit the `/etc/locale.gen` file and uncomment the line that says `en_US.UTF-8 UTF-8`
-    - Then run `locale-gen`
-    - Then in `/etc/locale.conf` set `LANG=en_US.UTF-8`
-- Set hostname
-    - Set your hostname in `/etc/hostname`
-    - Add your hostname to the `/etc/hosts` file with `127.0.1.1       hostname.localdomain hostname`
-- Setup connection manager
-    - Install the required packages with `pacman -S connman wpa_supplicant bluez`
-        - This installs the Connman connection manager, wifi wpa authentication support, and Bluetooth support
-    - Enable the connman service with `systemctl enable connman.service`
-- Configure initramfs
-    - Edit the `/etc/mkinitcpio.conf` file `HOOKS` property to have these parameters needed for disk encryption:
-        - `HOOKS="... **keyboard keymap** block **encrypt** ... filesystems ..."`
-        - Be sure to remove the `keyboard` item that is after the `block` item by default
-    - Edit the `/etc/mkinitcpio.d/linux.preset` to ensure both the initramfs and vmlinuz-linux files are put in the `/boot` directory
-    - Generate the new initramfs via `mkinitcpio -p linux`
-- Check if the refind bootloader is installed
-    - Look in the boot directory for a `refind` directory: `/boot/EFI/refind`
-    - Or a `refind.conf` file: `/boot/EFI/refind/refind.conf`
-    - Or a `refind_linux.conf` file: `/boot/refind_linux.conf`
-    - If these files are missing the refind bootloader must be installed
-    - Install the `refind-efi` package and run `refind-install`, [more instructions here](https://wiki.archlinux.org/index.php/REFInd)
-- Add a refind boot stanza
-    - Append partition uuid's to your `refind.conf` file for easier editting: `ls -l /dev/disk/by-uuid >> /boot/EFI/refind/refind.conf`
-    - Then edit `/boot/EFI/refind/refind.conf` and comment out the lines at the bottom
+## Chroot into your new system
+With the command `arch-chroot /mnt`.  
+
+Run all other commands from this section in this arch-chroot session.
+
+## Install Neovim
+With `pacman -S neovim`.
+
+## Setup users
+### Root password
+Set root password with the command `passwd`.  
+
+### Add a personal user
+First create with `useradd -m -G wheel -s /bin/bash <user>`.  
+
+Then set the user password with `passwd <user>`.  
+
+Give the user sudoer power with by editing the sudoers file (With the command `visudo`) to contain the entry:
+
+```
+<user> ALL=(ALL) ALL
+```
+
+## Set timezone
+With `ln -sf /usr/share/zoneinfo/Region/City /etc/localtime`.  
+So for me its `ln -sf /usr/share/zoneinfo/America/New_York /etc/localtime` right now.  
+
+Make sure the system clock is up to date with `hwclock --systohc`.
+
+## Locale setup
+Edit the `/etc/locale.gen` file and uncomment the line that says `en_US.UTF-8 UTF-8`.  
+Then run `locale-gen`.  
+
+Then in `/etc/locale.conf` set `LANG=en_US.UTF-8`.
+
+## Set hostname
+Set your hostname in `/etc/hostname`.  
+
+Add your hostname to the `/etc/hosts` file by adding an entry in the form:
+
+```
+127.0.1.1       hostname.localdomain hostname
+```
+
+## Setup connection manager
+Install the required packages with `pacman -S connman wpa_supplicant bluez`. This installs the Connman connection manager, wifi wpa authentication support, and Bluetooth support.  
+
+Enable the connman service with `systemctl enable connman.service`.
+
+## Configure initramfs
+Edit the `/etc/mkinitcpio.conf` file `HOOKS` property to have these parameters needed for disk encryption:
+
+```
+HOOKS="... **keyboard keymap** block **encrypt** ... filesystems ..."
+```
+Be sure to remove the `keyboard` item that is after the `block` item by default.  
+
+Next edit the `/etc/mkinitcpio.d/linux.preset` file to ensure both the initramfs and vmlinuz-linux files are put in the `/boot` directory.
+Generate the new initramfs via `mkinitcpio -p linux`.  
+
+## Check if the refind bootloader is installed
+Look in the boot directory for a `refind` directory: `/boot/EFI/refind`.  
+
+Or a `refind.conf` file: `/boot/EFI/refind/refind.conf`. Or a `refind_linux.conf` file: `/boot/refind_linux.conf`.  
+
+If these files are missing the refind bootloader must be installed. Install the `refind-efi` package and run `refind-install`, [more instructions here](https://wiki.archlinux.org/index.php/REFInd)
+
+## Add a refind boot stanza
+Append partition uuid's to your `refind.conf` file for easier editing: `ls -l /dev/disk/by-uuid >> /boot/EFI/refind/refind.conf`.  
+
+Then edit `/boot/EFI/refind/refind.conf` and comment out the uuid lines at the bottom from our last command.
     - Take note of your system and boot partition's UUIDs on the list for later usage
     - Make a boot stanza with this format:
         - The `cryptdevice` kernel option is necessary to decrypt the disk on startup
