@@ -179,6 +179,15 @@ menuentry "Arch Linux" {
 
 The `cryptdevice` kernel option is necessary to decrypt the disk on startup.
 
+## Update firmware
+The Linux Vendor Firmware Service (LVFS) is used to get the latest firmware updates. Install the fwupd community package with `aura -A fwupd` to access this functionality. 
+
+Use `fwupdmgr` to update firmware. First list the devices it detects with `fwupdmgr get-devices`.  
+Then download the latest LVFS metadata via `fwupdmgr refresh`.  
+
+Display available updates to the system with `fwupdmgr get-updates`.  
+Finally download and apply these updates with `fwupdmgr update`. Some updates may require a reboot to take effect.
+
 ## Dell XPS 13 specific setup
 This sub section provides the steps necessary to tweak Arch Linux so it runs as smoothly as possible on the XPS 13.  
 
@@ -187,25 +196,12 @@ Steps in this section were sourced from the [Arch Wiki Dell XPS 13 (9350)](https
 ### Install Intel Microcode
 With `pacman -S intel-ucode`.
 
-### Update BIOS
-Check the [Dell XPS 13 (9350) Support Update page](http://www.dell.com/support/home/us/en/04/product-support/product/xps-13-9350-laptop/drivers/advanced#headerBI) for BIOS updates.  
-
-If there are any updates that you have not installed, download the update binary and place it in `/boot/EFI`.  
-When it is time to reboot you must take an additional step to install this update.
-
 ## Reboot
 Exit the arch-chroot session with `exit`.  
 
 Unmount with `umount -R /mnt`.  
 
 Reboot with `reboot`.
-
-### BIOS Updates
-If you downloaded a BIOS update in one of the previous steps additional actions must be taken to install it.  
-
-As soon as your computer starts turning on again start tapping F12 quickly. This will open the boot menu. If you see the refind bootloader screen or any OS appears then restart and try again.  
-
-Once in the boot menu choose the BIOS Update option.
 
 # User Setup
 This section contains the steps necessary to setup a user account with wifi, a good console, editor, and wm.
