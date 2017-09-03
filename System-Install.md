@@ -154,10 +154,10 @@ If these files are missing the refind bootloader must be installed. Install the 
 ## Add a refind boot stanza
 Append partition uuid's to your `refind.conf` file for easier editing: `ls -l /dev/disk/by-uuid >> /boot/EFI/refind/refind.conf`.  
 
-Then edit `/boot/EFI/refind/refind.conf` and comment out the uuid lines at the bottom from our last command.
-    - Take note of your system and boot partition's UUIDs on the list for later usage
-    - Make a boot stanza with this format:
-        - The `cryptdevice` kernel option is necessary to decrypt the disk on startup
+Then edit `/boot/EFI/refind/refind.conf` and comment out the uuid lines at the bottom from our last command. Take note of your system and boot partition's UUIDs on the list for later usage.  
+
+Adda boot stanza with this format:
+
 ```
 menuentry "Arch Linux" {
     icon /EFI/refind/icons/os_arch.png
@@ -173,70 +173,98 @@ menuentry "Arch Linux" {
     }
 }
 ```
-- Install Intel Microcode with: `pacman -S intel-ucode`
-- Reboot
-    - Exit the arch-chroot session with `exit`
-    - Unmount with `umount -R /mnt`
-    - Reboot with `reboot`
+
+The `cryptdevice` kernel option is necessary to decrypt the disk on startup.
+
+## Install Intel Microcode
+With `pacman -S intel-ucode`.
+
+## Reboot
+Exit the arch-chroot session with `exit`.  
+
+Unmount with `umount -R /mnt`.  
+
+Reboot with `reboot`.
 
 # User Setup
 This section contains the steps necessary to setup a user account with wifi, a good console, editor, and wm.
 
-- Connect to wifi with connman
-    - Enable wifi with `connmanctl enable wifi`
-    - Confirm enabled with `connmanctl status`
-    - Scan for wifi with `connmanctl scan wifi`
-    - List networks with `connmanctl services`
-        - Make note of the name of the service for your desired wifi network
-    - Run the next commands in the connman interactive shell, launch via `connmanctl`
-    - Turn on auth agent with `agent on`
-    - Connect to the network with `connect <Service name>`
-    - Exit connman interactive shell with `exit`
-    - Test wifi connectivity after 5 seconds wit `ping google.com`
-- Setup Git
-    - Install Git and OpenSSH (For key pairs) with `pacman -S git openssh`
-    - Generate a key pair with `ssh-keygen -t ed25519`
-    - We will do more with this key pair later
-- Setup GnuPG (GPG)
-    - Install the gnupg package with `pacman -S gnupg`
-    - Generate a new key with `gpg --full-gen-key --expert`
-         - Make a `(9) ECC and ECC` key
-         - Select `(1) Curve 25519`
-         - Set key to expire in 1 year with `1y`
-         - Save calendar event with notification 2 weeks before, a week before, a day before, and 1 hour before about gpg key expiration
-         - Provide name
-         - Provide primary email address
-         - Put a comment
-             - Typically I include identifiers such as `Primary` and `Secure` separated by commas
-         - Enter passphrase
-         - If you would like to add more email addresses
-             - Edit key in gpg interactive mode enter `gpg --edit-key <first email>`
-             - Enter the following commands into gpg interactive mode
-             - `adduid`
-                 - Enter all the same information, except for with a new email address
-             - `quit` ans save changes
-             - We will configure git with this gpg key later
-- Install aura, and aur repository helper
-    - Make a `bin` directory at `$HOME/Documents/bin/`
-    - Go into this new directory and download aura with `git clone https://aur.archlinux.org/aura-bin.git`
-    - Cd into `aura-bin` directory, run `makepkg -si`
-    - The `aura` command will now be available, install aur packages with `aura -A <Package name>`
-- Install Zsh
-    - Install the `zsh` package with `pacman -S zsh`
-    - Make default shell with `chsh -s $(which zsh)`
-- Install Dotfiles
-    - Install [zshconf](https://github.com/Noah-Huppert/zshconf)
-        - With `git clone git@github.com:Noah-Huppert/zshconf $HOME/.config/zshconf`
-    - Install [Homeshick](https://github.com/andsens/homeshick)
-        - with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`
-    - Download dotfiles with homeshick: `homeshick clone https://github.com/Noah-Huppert/.dotfiles.git`
-    - Install Vim plugin manager Vundle
-        - With `git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim`
-    - Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`
-    - Add your new Git ssh key to the ssh-agent with `ssh-add ~/.ssh/id_ed25519`
-- Install Xorg with `pacman -S xorg-server xorg-xinit`
-- Instal bspwm
-    - Install the `bspwm` and `sxhkd` packages with `pacman -S bspwm sxhkd`
-    - Create an `~/.xinitrc` file with the contents `sxhkd & exec bspwm`
+## Connect to wifi with connman
+Enable wifi with `connmanctl enable wifi`.  
+Confirm enabled with `connmanctl status`.  
+
+Scan for wifi with `connmanctl scan wifi`.
+List networks with `connmanctl services`. Make note of the name of the service for your desired wifi network.  
+
+Run the next commands in the connman interactive shell, launch via `connmanctl`.  
+
+Turn on auth agent with `agent on`.  
+Connect to the network with `connect <Service name>`.  
+Exit connman interactive shell with `exit`.  
+
+Test wifi connectivity after 5 seconds wit `ping google.com`.
+
+## Setup Git
+Install Git and OpenSSH (For key pairs) with `pacman -S git openssh`.  
+
+Generate a key pair with `ssh-keygen -t ed25519`. We will do more with this key pair later.
+
+## Setup GnuPG (GPG)
+Install the GnuPG package with `pacman -S gnupg`.  
+
+Generate a new key with `gpg --full-gen-key --expert`. Use the following options:
+
+- Make a `(9) ECC and ECC` key
+- Select `(1) Curve 25519`
+- Set key to expire in 1 year with `1y`
+- Provide name
+- Provide primary email address
+- Put a comment
+     - Typically I include identifiers such as `Primary` and `Secure` separated by commas
+- Enter passphrase
+
+Save calendar event with notification 2 weeks before, a week before, a day before, and 1 hour before about gpg key expiration.  
+
+If you would like to add more email addresses edit key in gpg interactive mode via `gpg --edit-key <first email>`.  
+Enter the following commands into gpg interactive mode: 
+
+- `adduid`
+    - Enter all the same information, except for with a new email address
+- `quit` ans save changes
+- We will configure git with this gpg key later
+
+## Install aura
+Aura is an aur repository helper.  
+
+Make a `bin` directory at `$HOME/Documents/bin/`.  
+
+Go into this new directory and download aura with `git clone https://aur.archlinux.org/aura-bin.git`.  
+
+Cd into `aura-bin` directory, run `makepkg -si`.  
+The `aura` command will now be available, install aur packages with `aura -A <Package name>`.
+
+## Install Zsh
+Install the `zsh` package with `pacman -S zsh`.  
+Make default shell with `chsh -s $(which zsh)`.
+
+## Install Dotfiles
+Install [zshconf](https://github.com/Noah-Huppert/zshconf) with `git clone git@github.com:Noah-Huppert/zshconf $HOME/.config/zshconf`.  
+
+Install [Homeshick](https://github.com/andsens/homeshick) with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`.  
+
+Download dotfiles with homeshick via `homeshick clone https://github.com/Noah-Huppert/.dotfiles.git`.  
+
+Install Vim plugin manager Vundle with `git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim`.  
+
+Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`.  
+
+Add your new Git ssh key to the ssh-agent with `ssh-add ~/.ssh/id_ed25519`.
+
+## Install Xorg
+With `pacman -S xorg-server xorg-xinit`.
+
+## Install bspwm
+Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
+Create an `~/.xinitrc` file with the contents `sxhkd & exec bspwm`
 
 - Add the new key [to GitHub](https://github.com/settings/keys)
