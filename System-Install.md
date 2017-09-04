@@ -292,4 +292,7 @@ With `pacman -S xorg-server xorg-xinit`.
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
 Create an `~/.xinitrc` file with the contents `sxhkd & exec bspwm`
 
+## Install Alacritty
+Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) with `aura -A alacritty-git`.
+
 - Add the new key [to GitHub](https://github.com/settings/keys)
