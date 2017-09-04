@@ -304,4 +304,7 @@ Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) wi
 ## Install Chrome
 Install Google Chrome with `aura -A google-chrome`.
 
+## Yubikey drivers
+Install the Yubikey driver package with `pacman -S libu2f-host`
+
 - Add the new key [to GitHub](https://github.com/settings/keys)
