@@ -273,7 +273,7 @@ Install the `zsh` package with `pacman -S zsh`.
 Make default shell with `chsh -s $(which zsh)`.
 
 ## Install Dotfiles
-Install [zshconf](https://github.com/Noah-Huppert/zshconf) with `git clone git@github.com:Noah-Huppert/zshconf $HOME/.config/zshconf`.  
+Install [zshconf](https://github.com/Noah-Huppert/zshconf) with `git clone https://github.com/Noah-Huppert/zshconf.git $HOME/Documents/bin/zshconf`.  
 
 Install [Homeshick](https://github.com/andsens/homeshick) with `git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick`.  
 
@@ -290,9 +290,15 @@ With `pacman -S xorg-server xorg-xinit`.
 
 ## Install bspwm
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
-Create an `~/.xinitrc` file with the contents `sxhkd & exec bspwm`
+Create an `~/.xinitrc` file with the contents `exec bspwm`
+
+## Install dmenu
+Instal Dmenu, a program launcher with `pacman -S dmenu`.
 
 ## Install Alacritty
 Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) with `aura -A alacritty-git`.
+
+## Install Chrome
+ 
 
 - Add the new key [to GitHub](https://github.com/settings/keys)
