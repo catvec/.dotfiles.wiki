@@ -324,7 +324,9 @@ Your public GPG key can be exported by typing `gpg --armor --export <Key Id>`. W
 
 ### Keybase
 First install some dependencies with `pacman -S fuse gtk2`. Then install the keybase client with `aura -A keybase-bin`.  
-Remember to run `run_keybase` any time you install or upgrade keybase.
+Remember to run `run_keybase` any time you install or upgrade keybase.  
+
+Then run `keybase login` and `keybase pgp select` to login and import your public keys.
 
 ### Revoking an old key
 If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to.  
