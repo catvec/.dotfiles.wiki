@@ -295,10 +295,13 @@ Create an `~/.xinitrc` file with the contents `exec bspwm`
 ## Install dmenu
 Instal Dmenu, a program launcher with `pacman -S dmenu`.
 
+## Install the Source Code Pro font
+Install the Source Code Pro font with `pacman -S adobe-source-code-pro-fonts`.
+
 ## Install Alacritty
 Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) with `aura -A alacritty-git`.
 
 ## Install Chrome
- 
+Install Google Chrome with `aura -A google-chrome`.
 
 - Add the new key [to GitHub](https://github.com/settings/keys)
