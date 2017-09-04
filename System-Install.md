@@ -329,7 +329,7 @@ Remember to run `run_keybase` any time you install or upgrade keybase.
 Then run `keybase login` and `keybase pgp select` to login and import your public keys.
 
 ### Revoking an old key
-If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to.  
+If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to. This includes GitHub.  
 
 For keybase.io click the "Edit > Revoke key" menu option and run the command it tells you to.
 
