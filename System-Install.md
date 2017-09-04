@@ -262,6 +262,11 @@ Enter the following commands into gpg interactive mode:
 Finally generate a revocation key with `gpg --output revoke.asc --gen-revoke <Key id>`. Where `<Key id>` is any full or partial identifier for your gpg key, gpg is very flexible about what you put for this value (Ex., `noah.developer@gmail.com` and `noa` both work, or some part of my key id `E3F`).  
 Take this revocation key and save it in a secure backup location.
 
+### Revoking an old key
+If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to.  
+
+For keybase.io click the "Edit > Revoke key" menu option and run the command it tells you to.
+
 ## Install aura
 Aura is an aur repository helper.  
 
