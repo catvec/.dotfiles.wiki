@@ -205,6 +205,12 @@ Steps in this section were sourced from the [Arch Wiki Dell XPS 13 (9350) wiki p
 ### Install Intel Microcode
 With `pacman -S intel-ucode`.
 
+## Misc helper applications
+A few miscellaneous packages should be installed with `pacman -S arch-install-scripts tree`.
+
+- arch-install-scripts: Is installed to allow for the use of the `arch-chroot` command
+- tree: Is installed to allow for the use of the `tree` command 
+
 ## Reboot
 Exit the arch-chroot session with `exit`.  
 
