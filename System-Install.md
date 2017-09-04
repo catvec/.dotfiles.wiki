@@ -8,6 +8,7 @@ This page describes the steps necessary to setup a system from scratch
 - [Install Base](#install-base)
 - [System Prep](#system-prep)
 - [User Setup](#user-setup)
+- [Theming](#theming)
 
 # Overview
 This page documents the steps necessary to install and setup my Dell XPS 13 (9350) with Arch Linux. 
@@ -304,7 +305,19 @@ Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) wi
 ## Install Chrome
 Install Google Chrome with `aura -A google-chrome`.
 
-## Yubikey drivers
-Install the Yubikey driver package with `pacman -S libu2f-host`
+### Yubikey drivers
+To enable the Yubikey to be used in Google Chrome install the libu2f-host package with `pacman -S libu2f-host`.
 
-- Add the new key [to GitHub](https://github.com/settings/keys)
+## Publish new keys
+This sub section describes how to publish your new SSH and GPG keys to the appropriate places.
+
+### GitHub
+GitHub needs your new SSH key to allow you to pull from their server with the ssh Git protocol. It also allows you to input your GPG key to show that commits came from you.  
+
+Simply navigate to the [GitHub Key Setting page](https://github.com/settings/keys) and add the public forms of both keys.  
+The public SSH key will be located at `~/.ssh/id_ed25519.pub`.  
+
+Your public GPG key can be exported by typing `gpg --armor --export <Key Id>`. Where `<Key Id>` is the partial value of either the key signature or any of the key emails. 
+
+# Theming
+This section describes how to setup the Arch Linux environment to look pleasing. 
