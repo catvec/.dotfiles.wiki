@@ -342,5 +342,18 @@ If you would like to revoke can old key then publish your revocation key to any 
 
 For keybase.io click the "Edit > Revoke key" menu option and run the command it tells you to.
 
+## Setup development environment
+This sub section contains information about how to setup the environment for development.
+
+### Golang
+Install the go package with `pacman -S go`.  
+
+Then run `dotrc-edit` and change the following options:
+
+- `DOTRC_GO` to `true`
+- `DOTRC_GOPATH` to `$HOME/Documents/workspace/go`
+
+Then save the file and run `zsh-reload`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
