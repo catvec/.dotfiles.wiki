@@ -348,7 +348,9 @@ This sub section contains information about how to setup the environment for dev
 ### Golang
 Install the go package with `pacman -S go`.  
 
-Then run `dotrc-edit` and change the following options:
+Then make the GOPATH directory with `mkdir -p $HOME/Documents/workspace/go`.  
+
+After this run `dotrc-edit` and change the following options:
 
 - `DOTRC_GO` to `true`
 - `DOTRC_GOPATH` to `$HOME/Documents/workspace/go`
