@@ -320,6 +320,9 @@ To enable the Yubikey to be used in Google Chrome install the libu2f-host packag
 ## Publish new keys
 This sub section describes how to publish your new SSH and GPG keys to the appropriate places.
 
+### On the computer
+On the computer you can add your key to the ssh-agent so you don't have to type your password as much with `ssh-add ~/.ssh/id_ed25519`.  
+
 ### GitHub
 GitHub needs your new SSH key to allow you to pull from their server with the ssh Git protocol. It also allows you to input your GPG key to show that commits came from you.  
 
