@@ -296,7 +296,8 @@ Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reloa
 Add your new Git ssh key to the ssh-agent with `ssh-add ~/.ssh/id_ed25519`.
 
 ## Install Xorg
-With `pacman -S xorg-server xorg-xinit`.
+With `pacman -S xorg-server xorg-xinit xorg-xev`.  
+Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration.
 
 ## Install bspwm
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
