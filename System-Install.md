@@ -346,7 +346,7 @@ For keybase.io click the "Edit > Revoke key" menu option and run the command it 
 ## Setup development environment
 This sub section contains information about how to setup the environment for development.
 
-### Golang
+## Golang
 Install the go package with `pacman -S go`.  
 
 Then make the GOPATH directory with `mkdir -p $HOME/Documents/workspace/go`.  
@@ -359,6 +359,12 @@ After this run `dotrc-edit` and change the following options:
 Then save the file and run `zsh-reload`.  
 
 Finally install the Go dependency management tool with `go get -u github.com/golang/dep/cmd/dep`.
+
+## Google Cloud
+Install the GCloud CLI with `aura -A google-cloud-sdk`.  
+Then install kubectl with `gcloud components install kubectl`.  
+
+Finally install Helm with `aura -A kubernetes-helm`.
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
