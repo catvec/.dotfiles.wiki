@@ -358,7 +358,11 @@ After this run `dotrc-edit` and change the following options:
 
 Then save the file and run `zsh-reload`.  
 
-Finally install the Go dependency management tool with `go get -u github.com/golang/dep/cmd/dep`.
+### Go packages
+Several useful packages should be installed.  
+
+Install the Go dependency management tool with `go get -u github.com/golang/dep/cmd/dep`.  
+Install Robo, a Go task runner with `go get -u github.com/tj/robo`
 
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
