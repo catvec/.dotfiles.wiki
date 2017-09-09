@@ -303,6 +303,9 @@ Xev is a nice little program which shows keycodes as they are entered. Use these
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
 Create an `~/.xinitrc` file with the contents `exec bspwm`
 
+## XBindKeys
+XbindKeys is a utility that is used to bind the keys sxhkd can not, such as the media keys. Install with `pacman -S xbindkeys`.
+
 ## Install dmenu
 Instal Dmenu, a program launcher with `pacman -S dmenu`.
 
