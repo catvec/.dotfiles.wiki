@@ -366,6 +366,9 @@ Several useful packages should be installed.
 
 Install the Go dependency management tool with `go get -u github.com/golang/dep/cmd/dep`.
 
+## Htop
+Install htop with `pacman -S htop`.
+
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
 Then install kubectl with `gcloud components install kubectl`.  
