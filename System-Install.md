@@ -371,7 +371,10 @@ Install htop with `pacman -S htop`.
 
 ## Docker
 Install docker with `pacman -S docker`.  
-Then enable the docker.service with `systemctl enable docker.service`
+Then start and enable the docker.service with `systemctl start docker.service` and `systemctl enable docker.service`.  
+Add yourself to the docker group with `gpasswd -a <User> docker`.  
+
+Ensure everything is working with `docker info`.
 
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
