@@ -369,6 +369,10 @@ Install the Go dependency management tool with `go get -u github.com/golang/dep/
 ## Htop
 Install htop with `pacman -S htop`.
 
+## Docker
+Install docker with `pacman -S docker`.  
+Then enable the docker.service with `systemctl enable docker.service`
+
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
 Then install kubectl with `gcloud components install kubectl`.  
