@@ -386,6 +386,9 @@ Then install kubectl with `gcloud components install kubectl`.
 
 Finally install Helm with `aura -A kubernetes-helm`.
 
+## Zoom Conference
+Install zoom conference with `aura -A zoom`
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
