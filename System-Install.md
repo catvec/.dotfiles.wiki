@@ -315,6 +315,10 @@ Install the Source Code Pro font with `pacman -S adobe-source-code-pro-fonts`.
 ## Install Alacritty
 Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) with `aura -A alacritty-git`.
 
+## Install Pulse Audio
+Install the pulseaudio package with `pacman -S pulseaudio`.  
+Install a control panel with `pacman -S pavucontrol`
+
 ## Install Chrome
 Install Google Chrome with `aura -A google-chrome`.
 
