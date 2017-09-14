@@ -69,7 +69,7 @@ Unmount our dm-crypt container with `umount /mnt` and close the container with `
 Then to test if we set it up correctly open and mount the container again with `cryptsetup open /dev/sdXY cryptroot` and `mount /dev/mapper/cryptroot /mnt`.  
 Check that our boot directory is there with `ls /mnt`.  
 
-Mount the boot partition with `mount /dev/sdXZ /mnt/boot. Where `/dev/sdXZ` is your boot partition.
+Mount the boot partition with `mount /dev/sdXZ /mnt/boot`. Where `/dev/sdXZ` is your boot partition.
 
 # Install Base
 This section contains instructions on how to install the basic components of Arch linux.  
@@ -234,7 +234,7 @@ Turn on auth agent with `agent on`.
 Connect to the network with `connect <Service name>`.  
 Exit connman interactive shell with `exit`.  
 
-Test wifi connectivity after 5 seconds wit `ping google.com`.
+Test wifi connectivity after 5 seconds with `ping google.com`.
 
 ## Setup Git
 Install Git and OpenSSH (For key pairs) with `pacman -S git openssh`.  
@@ -262,10 +262,10 @@ Enter the following commands into gpg interactive mode:
 
 - `adduid`
     - Enter all the same information, except for with a new email address
-- `quit` ans save changes
+- `quit` and save changes
 - We will configure git with this gpg key later
 
-Finally generate a revocation key with `gpg --output revoke.asc --gen-revoke <Key id>`. Where `<Key id>` is any full or partial identifier for your gpg key, gpg is very flexible about what you put for this value (Ex., `noah.developer@gmail.com` and `noa` both work, or some part of my key id `E3F`).  
+Finally generate a revocation key with `gpg --output revoke.asc --gen-revoke <Key id>`. Where `<Key id>` is any full or partial identifier for your gpg key, gpg is very flexible about what you put for this value (Ex., `noah.programmer@gmail.com` and `noa` both work, or some part of my key id `E3F`).  
 Take this revocation key and save it in a secure backup location.
 
 ## Install aura
@@ -293,8 +293,6 @@ Install Vim plugin manager Vundle with `git clone https://github.com/VundleVim/V
 
 Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`.  
 
-Add your new Git ssh key to the ssh-agent with `ssh-add ~/.ssh/id_ed25519`.
-
 ## Install Xorg
 With `pacman -S xorg-server xorg-xinit xorg-xev`.  
 Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration.
@@ -302,9 +300,6 @@ Xev is a nice little program which shows keycodes as they are entered. Use these
 ## Install bspwm
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
 Create an `~/.xinitrc` file with the contents `exec bspwm`
-
-## XBindKeys
-XbindKeys is a utility that is used to bind the keys sxhkd can not, such as the media keys. Install with `pacman -S xbindkeys`.
 
 ## Install dmenu
 Instal Dmenu, a program launcher with `pacman -S dmenu`.
@@ -319,8 +314,9 @@ Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) wi
 Install the pulseaudio package with `pacman -S pulseaudio`.  
 Install a control panel with `pacman -S pavucontrol`
 
-## Install Chrome
-Install Google Chrome with `aura -A google-chrome`.
+## Web browsers
+Install Google Chrome with `aura -A google-chrome`.  
+Install Firefox with `pacman -S firefox`.
 
 ### Yubikey drivers
 To enable the Yubikey to be used in Google Chrome install the libu2f-host package with `pacman -S libu2f-host`.
@@ -346,7 +342,7 @@ Remember to run `run_keybase` any time you install or upgrade keybase.
 Then run `keybase login` and `keybase pgp select` to login and import your public keys.
 
 ### Revoking an old key
-If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to. This includes GitHub.  
+If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to. For GitHub simply remove the key.  
 
 For keybase.io click the "Edit > Revoke key" menu option and run the command it tells you to.
 
@@ -378,7 +374,8 @@ Install docker with `pacman -S docker`.
 Then start and enable the docker.service with `systemctl start docker.service` and `systemctl enable docker.service`.  
 Add yourself to the docker group with `gpasswd -a <User> docker`.  
 
-Ensure everything is working with `docker info`.
+Ensure everything is working with `docker info`.  
+A reboot may be required.
 
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
