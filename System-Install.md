@@ -372,6 +372,9 @@ Install the Go dependency management tool with `go get -u github.com/golang/dep/
 ## Htop
 Install htop with `pacman -S htop`.
 
+## Node
+Install node and yarn with `pacman -S yarn nodejs`.
+
 ## Docker
 Install docker with `pacman -S docker`.  
 Then start and enable the docker.service with `systemctl start docker.service` and `systemctl enable docker.service`.  
