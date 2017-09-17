@@ -304,8 +304,11 @@ Create an `~/.xinitrc` file with the contents `exec bspwm`
 ## Install dmenu
 Instal Dmenu, a program launcher with `pacman -S dmenu`.
 
-## Install the Source Code Pro font
-Install the Source Code Pro font with `pacman -S adobe-source-code-pro-fonts`.
+## Install locker
+Install i3lock with `pacman -S i3lock`.
+
+## Install fonts
+Install Robot, Noto, Source Code Pro, and Fira Mono with `pacman -S ttf-roboto noto-fonts ttf-fira-mono adobe-source-code-pro-fonts`.  
 
 ## Install Alacritty
 Install the [Alacritty terminal emulator](https://github.com/jwilm/alacritty) with `aura -A alacritty-git`.
