@@ -372,6 +372,9 @@ Install the Go dependency management tool with `go get -u github.com/golang/dep/
 ## Htop
 Install htop with `pacman -S htop`.
 
+## Scrot
+Install Scrot to take screenshots with `pacman -S scrot`
+
 ## Node
 Install node and yarn with `pacman -S yarn nodejs`.
 
