@@ -414,6 +414,11 @@ Finally install Helm with `aura -A kubernetes-helm`.
 ## Zoom Conference
 Install zoom conference with `aura -A zoom`
 
+## Image conversion
+Install the imagemagick package with `pacman -S imagemagick`.  
+
+To convert from jpg to png run `mogrify -format png /path/*.jpg`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
