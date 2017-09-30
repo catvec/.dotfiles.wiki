@@ -316,6 +316,13 @@ Instal Dmenu, a program launcher with `pacman -S dmenu`.
 ## Install locker
 Install i3lock with `pacman -S i3lock`.
 
+## Set background
+Use a program called feh to set your desktop background. Install it with `pacman -S feh`.  
+
+Set the background with `feh --{bg-scale,bg-fill} /usr/share/pixmaps/filename.ext`.  
+
+Currently I am using [this rock background](https://www.reddit.com/r/pics/comments/736kou/rocks_perched_on_eroded_pillars_of_dirt_in_the/).
+
 ## Install fonts
 Install Robot, Noto, Source Code Pro, and Fira Mono with `pacman -S ttf-roboto noto-fonts ttf-fira-mono adobe-source-code-pro-fonts`.  
 
