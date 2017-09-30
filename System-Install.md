@@ -295,7 +295,16 @@ Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reloa
 
 ## Install Xorg
 With `pacman -S xorg-server xorg-xinit xorg-xev`.  
-Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration.
+Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration.  
+
+## Install Xrandr
+Xrandr is a utility to help manage multiple desktops. Install the xrandr package with `pacman -S xorg-xrandr`.  
+
+Run `xrandr` with no arguments to list the displays available. One can determine the name of an external display port by running `xrandr` before and after you plug in a cable.
+
+To extend displays run `xrandr --output <secondary display name> --{above,below,right-of,left-of} <primary display name>`.  
+
+To mirror displays run `xrandr --output <secondary display name --same-as <primary display name>`
 
 ## Install bspwm
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
