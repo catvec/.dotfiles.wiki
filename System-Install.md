@@ -282,6 +282,10 @@ The `aura` command will now be available, install aur packages with `aura -A <Pa
 Install the `zsh` package with `pacman -S zsh`.  
 Make default shell with `chsh -s $(which zsh)`.
 
+## Install TMux
+Install TMux with the tmux package with `pacman -S tmux`.  
+Install a shell completion package with `aura -A tmux-bash-completion`
+
 ## Install Dotfiles
 Install [zshconf](https://github.com/Noah-Huppert/zshconf) with `git clone https://github.com/Noah-Huppert/zshconf.git $HOME/Documents/bin/zshconf`.  
 
