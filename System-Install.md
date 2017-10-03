@@ -388,7 +388,8 @@ Then save the file and run `zsh-reload`.
 Several useful packages should be installed.  
 
 Install the Go dependency management tool with `go get -u github.com/golang/dep/cmd/dep`.  
-Install goimports with `go get golang.org/x/tools/cmd/goimports`.
+Install goimports with `go get golang.org/x/tools/cmd/goimports`.  
+Install go rename with `go get golang.org/x/tools/refactor/rename`
 
 ## Htop
 Install htop with `pacman -S htop`.
