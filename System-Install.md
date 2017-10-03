@@ -341,6 +341,9 @@ Install a control panel with `pacman -S pavucontrol`
 Install Google Chrome with `aura -A google-chrome`.  
 Install Firefox with `pacman -S firefox`.
 
+### Flash
+Install flash with `pacman -S flashplugin`
+
 ### Yubikey drivers
 To enable the Yubikey to be used in Google Chrome install the libu2f-host package with `pacman -S libu2f-host`.
 
