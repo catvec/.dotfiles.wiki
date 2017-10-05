@@ -428,6 +428,12 @@ Install the imagemagick package with `pacman -S imagemagick`.
 
 To convert from jpg to png run `mogrify -format png /path/*.jpg`.
 
+## Printers
+Install the cups package for printers: `pacman -S cups`.  
+Then start and enable the `org.cups.cupsd.service` service with `systemctl {enable,start} org.cups.cupsd.service`.  
+
+Finally add your user to the `sys` group so it can access CUPS settings with `usermod -a -G sys <user>`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
