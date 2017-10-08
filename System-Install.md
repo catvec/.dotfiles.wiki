@@ -361,6 +361,11 @@ The public SSH key will be located at `~/.ssh/id_ed25519.pub`.
 
 Your public GPG key can be exported by typing `gpg --armor --export <Key Id>`. Where `<Key Id>` is the partial value of either the key signature or any of the key emails. 
 
+## Mosh
+Install the mosh ssh client. This client deals with bad ssh connections. Allowing you to type while the connection goes out intermittently.   
+
+Install with `pacman -S mosh`.
+
 ### Keybase
 First install some dependencies with `pacman -S fuse gtk2`. Then install the keybase client with `aura -A keybase-bin`.  
 Remember to run `run_keybase` any time you install or upgrade keybase.  
