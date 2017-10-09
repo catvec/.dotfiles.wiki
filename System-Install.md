@@ -428,6 +428,12 @@ Finally install Helm with `aura -A kubernetes-helm`.
 ## Zoom Conference
 Install zoom conference with `aura -A zoom`
 
+## Signal
+Install signal with `aura -A signal`.
+
+## WhatsApp 
+Install whatapp with `aura -A whatsapp-desktop`.
+
 ## Image conversion
 Install the imagemagick package with `pacman -S imagemagick`.  
 
