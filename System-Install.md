@@ -441,6 +441,9 @@ Finally add your user to the `sys` group so it can access CUPS settings with `us
 
 You can then administer printers via the [web ui](http://localhost:631).
 
+## LaTex
+Install LaTex with `pacman -S texlive-most`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
