@@ -450,6 +450,10 @@ You can then administer printers via the [web ui](http://localhost:631).
 ## LaTex
 Install LaTex with `pacman -S texlive-most`.
 
+## Spell Checker
+Install the GNU Aspell checker with `pacman -S aspell-en`.  
+This will download the aspell english dictionary and the aspell utility.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
