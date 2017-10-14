@@ -299,7 +299,10 @@ Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reloa
 
 ## Install Xorg
 With `pacman -S xorg-server xorg-xinit xorg-xev`.  
-Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration.  
+Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration. 
+
+### Config
+Download and copy this [30-touchpad.conf](https://gist.github.com/Noah-Huppert/d23964d4bec15226cf6ad5ca569d8dd9) file into your `/etc/X11/xorg.conf.d`.
 
 ## Install Xrandr
 Xrandr is a utility to help manage multiple desktops. Install the xrandr package with `pacman -S xorg-xrandr`.  
