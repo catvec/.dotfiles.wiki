@@ -342,7 +342,10 @@ Install a control panel with `pacman -S pavucontrol`
 
 ## Web browsers
 Install Google Chrome with `aura -A google-chrome`.  
-Install Firefox with `pacman -S firefox`.
+Install Firefox with `pacman -S firefox`.  
+Install the Firefox beta with `aura -A firefox-beta-bin`.  
+
+Make Firefox Beta open pdf files by default with: `xdg-mime default firefox-beta-bin.desktop application/pdf`.
 
 ### Flash
 Install flash with `pacman -S flashplugin`
