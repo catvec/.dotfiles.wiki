@@ -461,7 +461,7 @@ Install the GNU Aspell checker with `pacman -S aspell-en`.
 This will download the aspell english dictionary and the aspell utility.
 
 ## Travis CI
-Install the Travis CI CLI with `aura -A travis`.
+Install the Travis CI CLI with `aura -A ruby-travis`.
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
