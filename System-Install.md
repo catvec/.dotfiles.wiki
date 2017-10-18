@@ -464,6 +464,9 @@ This will download the aspell english dictionary and the aspell utility.
 To install the Travis CI CLI you must first install ruby with `pacman -S ruby`.  
 Next install the Travis CI CLI with `gem install travis`.
 
+## Spotify
+Install the Spotify app with `aura -A spotify`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
