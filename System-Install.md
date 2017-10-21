@@ -348,7 +348,7 @@ Install the Firefox beta with `aura -A firefox-beta-bin`.
 Make Firefox Beta open pdf files by default with: `xdg-mime default firefox-beta-bin.desktop application/pdf`.
 
 ### Flash
-Install flash with `pacman -S flashplugin`
+Don't install flash. If you must access a website that requires flash use another computer / os.
 
 ### Yubikey drivers
 To enable the Yubikey to be used in Google Chrome install the libu2f-host package with `pacman -S libu2f-host`.
