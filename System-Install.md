@@ -317,6 +317,9 @@ To mirror displays run `xrandr --output <secondary display name --same-as <prima
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
 Create an `~/.xinitrc` file with the contents `exec bspwm`
 
+## Install Compton
+Install Compton with `pacman -S compoton`.
+
 ## Install dmenu
 Instal Dmenu, a program launcher with `pacman -S dmenu`.
 
