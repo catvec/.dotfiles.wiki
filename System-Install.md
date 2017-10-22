@@ -456,6 +456,9 @@ You can then administer printers via the [web ui](http://localhost:631).
 ## LaTex
 Install LaTex with `pacman -S texlive-most`.
 
+## Screenfetch
+Install the Screenfetch package with `pacman -S screenfetch`.
+
 ## Spell Checker
 Install the GNU Aspell checker with `pacman -S aspell-en`.  
 This will download the aspell english dictionary and the aspell utility.
