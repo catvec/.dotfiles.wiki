@@ -326,6 +326,9 @@ Instal Dmenu, a program launcher with `pacman -S dmenu`.
 ## Install locker
 Install i3lock with `pacman -S i3lock`.
 
+## Install xdo
+Install xdo, a utility used to modify xwindows with `aura -A xdo`.
+
 ## Set background
 Use a program called feh to set your desktop background. Install it with `pacman -S feh`.  
 
