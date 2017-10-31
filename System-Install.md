@@ -473,6 +473,12 @@ This will download the aspell english dictionary and the aspell utility.
 To install the Travis CI CLI you must first install ruby with `pacman -S ruby`.  
 Next install the Travis CI CLI with `gem install travis`.
 
+## Lastpass CLI
+Install the lastpass CLI with `aura -A lastpass-cli`.
+
+## Backblaze B2 CLI
+Install the Backblaze B2 CLI with `aura -A backblaze-b2`.
+
 ## Spotify
 Install the Spotify app with `aura -A spotify`.
 
