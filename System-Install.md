@@ -482,6 +482,9 @@ Install the Backblaze B2 CLI with `aura -A backblaze-b2`.
 ## Spotify
 Install the Spotify app with `aura -A spotify`.
 
+## JQ
+Install JQ, the json processor JQ with `pacman -S jq`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
