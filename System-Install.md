@@ -485,6 +485,9 @@ Install the Spotify app with `aura -A spotify`.
 ## JQ
 Install JQ, the json processor JQ with `pacman -S jq`.
 
+## Terraform
+Install terraform with `pacman -S terraform`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
