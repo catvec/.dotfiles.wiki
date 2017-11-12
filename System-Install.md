@@ -102,6 +102,9 @@ Run all other commands from this section in this arch-chroot session.
 ## Install Neovim
 With `pacman -S neovim`.
 
+### Setup completion
+Install the `neovim` Python package with `sudo pip3 install neovim`. 
+
 ## Setup users
 ### Root password
 Set root password with the command `passwd`.  
