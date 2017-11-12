@@ -436,7 +436,7 @@ Ensure everything is working with `docker info`.
 A reboot may be required.
 
 ## Install Rkt
-Install rkt with `pacman -S rkt`.
+Install rkt with `pacman -S rkt acbuild`.
 
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
