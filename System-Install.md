@@ -435,6 +435,9 @@ Add yourself to the docker group with `gpasswd -a <User> docker`.
 Ensure everything is working with `docker info`.  
 A reboot may be required.
 
+## Install Rkt
+Install rkt with `pacman -S rkt`.
+
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
 Then install kubectl with `gcloud components install kubectl`.  
