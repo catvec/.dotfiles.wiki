@@ -339,6 +339,10 @@ Set the background with `feh --{bg-scale,bg-fill} /usr/share/pixmaps/filename.ex
 
 Currently I am using [this rock background](https://www.reddit.com/r/pics/comments/736kou/rocks_perched_on_eroded_pillars_of_dirt_in_the/).
 
+## Install Java
+Install java with `pacman -S jre9-openjdk-headless jre9-openjdk jdk9-openjdk openjdk9-doc openjdk9-src`.  
+Install the ant build to with `pacman -S apache-ant`.
+
 ## Install fonts
 Install Robot, Noto, Source Code Pro, and Fira Mono with `pacman -S ttf-roboto noto-fonts ttf-fira-mono adobe-source-code-pro-fonts`.  
 
