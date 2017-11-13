@@ -438,6 +438,9 @@ A reboot may be required.
 ## Install Rkt
 Install rkt with `pacman -S rkt acbuild`.
 
+## Redis CLI
+Install Redis and the Redis CLI with `pacman -S redis`.
+
 ## Google Cloud
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
 Then install kubectl with `gcloud components install kubectl`.  
