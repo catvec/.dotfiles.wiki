@@ -502,6 +502,21 @@ Install JQ, the json processor JQ with `pacman -S jq`.
 ## Terraform
 Install terraform with `pacman -S terraform`.
 
+## Android
+To develop Android apps a couple steps must be completed. All of which where taken from the [Android Arch Wiki Page](https://wiki.archlinux.org/index.php/android).
+
+- Enable pacman multilib repository:
+  Edit the `/etc/pacman.conf` and uncomment the `[multilib]` line, and the line following
+- Install the Android packafges with `aura -A android-platform android-sdk android-sdk-platform-tools android-sdk-build-tools android-support android-suport-repository`
+- Create an sdk user linux group with `groupadd sdkusers`
+- Add your current user to this group with `gpasswd -a <user> sdkusers`
+- Give the sdkusers group access to the Android sdk with:
+  ```
+  chown -R :sdkusers /opt/android-sdk/
+  chmod -R g+w /opt/android-sdk/
+  ```
+- Re login to get the new user group permissions with `newgrp sdkusers`
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
