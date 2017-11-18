@@ -100,7 +100,9 @@ With the command `arch-chroot /mnt`.
 Run all other commands from this section in this arch-chroot session.
 
 ## Install Neovim
-With `pacman -S neovim`.
+With `pacman -S neovim`.  
+
+Install the go code completion dependency GoCode with `go get -u github.com/nsf/gocode`.
 
 ### Setup completion
 Install the `neovim` Python package with `sudo pip3 install neovim`. 
