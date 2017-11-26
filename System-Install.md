@@ -504,6 +504,9 @@ Install JQ, the json processor JQ with `pacman -S jq`.
 ## Terraform
 Install terraform with `pacman -S terraform`.
 
+## TLDR
+Install the tldr help tool with: `aura -A tldr-git`.
+
 ## Android
 To develop Android apps a couple steps must be completed. All of which where taken from the [Android Arch Wiki Page](https://wiki.archlinux.org/index.php/android).
 
