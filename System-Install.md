@@ -521,6 +521,7 @@ To develop Android apps a couple steps must be completed. All of which where tak
   chmod -R g+w /opt/android-sdk/
   ```
 - Re login to get the new user group permissions with `newgrp sdkusers`
+- Add udev rules for Android devices with `pacman -S android-udev`
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
