@@ -343,7 +343,9 @@ Currently I am using [this rock background](https://www.reddit.com/r/pics/commen
 
 ## Install Java
 Install java with `pacman -S jre9-openjdk-headless jre9-openjdk jdk9-openjdk openjdk9-doc openjdk9-src`.  
-Install the ant build to with `pacman -S apache-ant`.
+Install the ant build to with `pacman -S apache-ant`.  
+
+Install kotlin with `pacman -S kotlin`.
 
 ## Install fonts
 Install Robot, Noto, Source Code Pro, and Fira Mono with `pacman -S ttf-roboto noto-fonts ttf-fira-mono adobe-source-code-pro-fonts`.  
