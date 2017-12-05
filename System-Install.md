@@ -506,6 +506,9 @@ Install JQ, the json processor JQ with `pacman -S jq`.
 ## Terraform
 Install terraform with `pacman -S terraform`.
 
+## Slack
+Install the Slack desktop app with `aura -A slack-desktop`.
+
 ## TLDR
 Install the tldr help tool with: `aura -A tldr-git`.
 
