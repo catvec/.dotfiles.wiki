@@ -530,6 +530,13 @@ To develop Android apps a couple steps must be completed. All of which where tak
   ```
 - Re login to get the new user group permissions with `newgrp sdkusers`
 - Add udev rules for Android devices with `pacman -S android-udev`
+- Install Android Studio with `aura -A android-studio`.
+
+## Intellij Idea
+Install Intellij idea with `aura -A intellij-idea-ultimate-edition`.
+
+## CLion
+Install CLion with `aura -A clion`.
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
