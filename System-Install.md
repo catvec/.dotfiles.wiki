@@ -538,6 +538,9 @@ Install Intellij idea with `aura -A intellij-idea-ultimate-edition`.
 ## CLion
 Install CLion with `aura -A clion`.
 
+## NTFS
+Install NTFS file system support so you can access USBs: `pacman -S ntfs-3g`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
