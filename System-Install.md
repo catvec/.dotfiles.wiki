@@ -541,6 +541,9 @@ Install CLion with `aura -A clion`.
 ## NTFS
 Install NTFS file system support so you can access USBs: `pacman -S ntfs-3g`.
 
+## Wget
+Install wget with `pacman -S wget`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
