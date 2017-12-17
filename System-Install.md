@@ -547,6 +547,9 @@ Install wget with `pacman -S wget`.
 ## Record My Desktop
 Install the Record My Desktop screen recorder with: `pacman -S recordmydesktop`.
 
+## Mencoder
+Install the mencoder application, used for video encoding, via `pacman -S mencoder`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
