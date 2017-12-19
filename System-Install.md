@@ -298,9 +298,14 @@ Install [Homeshick](https://github.com/andsens/homeshick) with `git clone git://
 
 Download dotfiles with homeshick via `homeshick clone https://github.com/Noah-Huppert/.dotfiles.git`.  
 
-Install Vim plugin manager Vundle with `git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim`.  
+Install Vim plugin manager Plug with `curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim`.  
 
 Edit the dotrc file to your content with `dotrc-edit` and reload with `zsh-reload`.  
+
+### Scripts
+Install the [scripts](https://github.com/Noah-Huppert/scripts) repository with `git clone git@github.com:Noah-Huppert/scripts.git ~/Documents/bin/scripts`.  
+
+Follow [the scripts instructions to setup the `bklight` script](https://github.com/Noah-Huppert/scripts#bklight). This will allow you to invoke the `bklight` script without entering your password.
 
 ## Install Xorg
 With `pacman -S xorg-server xorg-xinit xorg-xev`.  
