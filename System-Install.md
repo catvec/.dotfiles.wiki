@@ -509,8 +509,9 @@ Install terraform with `pacman -S terraform`.
 ## Slack
 Install the Slack desktop app with `aura -A slack-desktop`.
 
-## Foxit Reader
-Install Foxit Reader, a PDF viewer, with `aura -A foxitreader`.
+## FoxitReader
+Install Foxit Reader, a PDF viewer, with `aura -A foxitreader`.  
+Make FoxItReader the default pdf viewer with: `xdg-mime default foxitreader.desktop application/pdf`.
 
 ## TLDR
 Install the tldr help tool with: `aura -A tldr-git`.
