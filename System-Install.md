@@ -554,6 +554,7 @@ Install the mencoder application, used for video encoding, via `pacman -S mencod
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
 ## Polybar
+Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
 Install polybar with `aura -A polybar`.  
 Install the Font Awesome font with `aura -A ttf-font-awesome`.  
 Install the Material Icons Font with `aura -A ttf-material-icons`.
