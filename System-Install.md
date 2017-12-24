@@ -555,16 +555,8 @@ Install the Record My Desktop screen recorder with: `pacman -S recordmydesktop`.
 ## Mencoder
 Install the mencoder application, used for video encoding, via `pacman -S mencoder`.
 
-## Xbacklight
-Examples where taken from the [Arch Linux Backlight wiki page](https://wiki.archlinux.org/index.php/backlight#xbacklight).  
-Install xbacklight, for controlling the device backlight, with `pacman -S xorg-xbacklight`.  
-You can then set the backlight via:  
-
-```
-xbacklight -set %Val
-xbacklight -inc Val
-xbacklight -dec Val
-```
+## Sqitch
+Install Sqitch, an SQL database migration tool, with `aura -A perl-app-sqitch`.  
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
