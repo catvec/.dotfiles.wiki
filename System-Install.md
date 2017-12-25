@@ -562,7 +562,10 @@ Install Sqitch, an SQL database migration tool, with `aura -A perl-app-sqitch`.
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
 ## Font tool xdf
-To easily view font glyphs install the xdf tool with `pacman -S xorg-xfd`.
+To easily view font glyphs install the xdf tool with `pacman -S xorg-xfd`.  
+
+## Hack Font
+Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack`.
 
 ## Polybar
 Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
