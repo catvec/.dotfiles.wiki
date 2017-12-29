@@ -581,3 +581,4 @@ Install polybar with `aura -A polybar`.
 Install the Font Awesome font with `aura -A ttf-font-awesome`.  
 Install the Material Icons Font with `aura -A ttf-material-icons`.  
 Install the Siji font with `aura -A siji-git`.  
+Install the Nerd Font pack with `aura -A nerd-fonts-complete`.
