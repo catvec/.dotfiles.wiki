@@ -561,6 +561,9 @@ Install Sqitch, an SQL database migration tool, with `aura -A perl-app-sqitch`.
 ## PGCLI
 Install the Postgres CLI pgcli with `aura -A pgcli`.
 
+## Thunar
+Install the thunar file manager with `pacman -S thunar`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
