@@ -558,6 +558,9 @@ Install the mencoder application, used for video encoding, via `pacman -S mencod
 ## Sqitch
 Install Sqitch, an SQL database migration tool, with `aura -A perl-app-sqitch`.  
 
+## PGCLI
+Install the Postgres CLI pgcli with `aura -A pgcli`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
