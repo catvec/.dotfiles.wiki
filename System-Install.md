@@ -538,7 +538,9 @@ To develop Android apps a couple steps must be completed. All of which where tak
 - Install Android Studio with `aura -A android-studio`.
 
 ## Intellij Idea
-Install Intellij idea with `aura -A intellij-idea-ultimate-edition`.
+Install Intellij idea with `aura -A intellij-idea-ultimate-edition`.  
+
+Install DataGrips, a database browser with `aura -A datagrips`.
 
 ## CLion
 Install CLion with `aura -A clion`.
