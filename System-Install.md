@@ -520,6 +520,9 @@ Make FoxItReader the default pdf viewer with: `xdg-mime default foxitreader.desk
 ## TLDR
 Install the tldr help tool with: `aura -A tldr-git`.
 
+## Go Debug
+Install the go debugger with `go get github.com/mailgun/godebug`.
+
 ## Android
 To develop Android apps a couple steps must be completed. All of which where taken from the [Android Arch Wiki Page](https://wiki.archlinux.org/index.php/android).
 
