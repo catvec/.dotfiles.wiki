@@ -569,6 +569,15 @@ Install the Postgres CLI pgcli with `aura -A pgcli`.
 ## Thunar
 Install the thunar file manager with `pacman -S thunar`.
 
+## Virtual Env
+Install python virtual env with: `pacman -S python-virtualenv`.  
+
+To use VirtualEnv create a directory for the virtual environment. Then create the virtual environment with `virtualenv <dir>`.
+
+## Jupyter notebook
+Install Juypter notebook with: `pip install jupyter`.  
+Next start it with `jupyter notebook`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
