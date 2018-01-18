@@ -440,7 +440,7 @@ Install node and yarn with `pacman -S yarn nodejs`.
 Install the Heroku CLI with `npm install -g heroku-cli`.
 
 ## Docker
-Install docker with `pacman -S docker`.  
+Install docker with `pacman -S docker docker-compose`.  
 Then start and enable the docker.service with `systemctl start docker.service` and `systemctl enable docker.service`.  
 Add yourself to the docker group with `gpasswd -a <User> docker`.  
 
