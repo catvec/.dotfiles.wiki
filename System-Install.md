@@ -578,6 +578,11 @@ To use VirtualEnv create a directory for the virtual environment. Then create th
 Install Juypter notebook with: `pip install jupyter`.  
 Next start it with `jupyter notebook`.
 
+## Etherium
+Install the client & server with `pacman -S geth`.  
+Install the compiler with `pacman -S solidity`.
+
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
