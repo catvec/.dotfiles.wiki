@@ -582,6 +582,8 @@ Next start it with `jupyter notebook`.
 Install the client & server with `pacman -S geth`.  
 Install the compiler with `pacman -S solidity`.
 
+## Drone
+Install The [Drone](drone.io) CLI with `aura -A drone-cli`.  
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
