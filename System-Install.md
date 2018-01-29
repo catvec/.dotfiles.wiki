@@ -591,6 +591,9 @@ Install NCDU a disk usage visualizer with `pacman -S ncdu`.
 ## Drone
 Install The [Drone](drone.io) CLI with `aura -A drone-cli`.  
 
+## CKan
+Install the the KSP mod manager CKan with `aura -A ckan`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
