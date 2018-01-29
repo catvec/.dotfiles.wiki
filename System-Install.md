@@ -589,7 +589,10 @@ Install Steam with `pacman -S steam`.
 Install NCDU a disk usage visualizer with `pacman -S ncdu`.
 
 ## Drone
-Install The [Drone](drone.io) CLI with `aura -A drone-cli`.  
+Install The [Drone](drone.io) CLI with `aura -A drone-cli`.
+
+## KSP
+Install the `ttf-ms-fonts` package with `aura -A  ttf-ms-fonts`. 
 
 ## CKan
 Install the the KSP mod manager CKan with `aura -A ckan`.
