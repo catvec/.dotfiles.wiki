@@ -597,6 +597,9 @@ Install the `ttf-ms-fonts` package with `aura -A  ttf-ms-fonts`.
 ## CKan
 Install the the KSP mod manager CKan with `aura -A ckan`.
 
+## ltunify
+Install ltunify, a untility to connect to wireless mice, with `aura -A ltunify-git`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
