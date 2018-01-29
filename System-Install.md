@@ -582,6 +582,12 @@ Next start it with `jupyter notebook`.
 Install the client & server with `pacman -S geth`.  
 Install the compiler with `pacman -S solidity`.
 
+## Steam
+Install Steam with `pacman -S steam`.
+
+## NCDU
+Install NCDU a disk usage visualizer with `pacman -S ncdu`.
+
 ## Drone
 Install The [Drone](drone.io) CLI with `aura -A drone-cli`.  
 
