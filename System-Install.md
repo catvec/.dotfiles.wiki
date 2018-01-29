@@ -598,7 +598,11 @@ Install the `ttf-ms-fonts` package with `aura -A  ttf-ms-fonts`.
 Install the the KSP mod manager CKan with `aura -A ckan`.
 
 ## ltunify
-Install ltunify, a untility to connect to wireless mice, with `aura -A ltunify-git`.
+Install ltunify, a untility to connect to wireless mice, with `aura -A ltunify-git`.  
+
+Instructions sourced from [the wireless mice Arch linux wiki page](https://wiki.archlinux.org/index.php/Logitech_Unifying_Receiver#ltunify).  
+
+To connect to a wireless mouse run `ltunify pair`.
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
