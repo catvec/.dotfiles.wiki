@@ -608,7 +608,19 @@ Instructions sourced from [the wireless mice Arch linux wiki page](https://wiki.
 To connect to a wireless mouse run `ltunify pair`.
 
 ## Resillio Sync
-Install Resillio Sync with `aura -A rslsync`.
+Install Resillio Sync with `aura -A rslsync`.  
+
+The following steps were sourced from the [Resillio Sync Wiki Page](https://wiki.archlinux.org/index.php/Resilio_Sync#Configuration).  
+
+Create the storage directory by running `mkdir ~/Documents/sync`.  
+Make sure to edit the configuration in `~/.config/rslsync/rslsync.conf`.  
+
+You might want to change the following parameters:
+
+- `device_name`
+- `storage_path`
+- `webui/login`
+- `webui/password`
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
