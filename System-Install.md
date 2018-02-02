@@ -607,6 +607,9 @@ Instructions sourced from [the wireless mice Arch linux wiki page](https://wiki.
 
 To connect to a wireless mouse run `ltunify pair`.
 
+## Resillio Sync
+Install Resillio Sync with `aura -A rslsync`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
