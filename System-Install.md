@@ -620,7 +620,9 @@ You might want to change the following parameters:
 - `device_name`
 - `storage_path`
 - `webui/login`
-- `webui/password`
+- `webui/password`  
+
+Then enable and start the `rslsync.service` systemctl unit with `systemctl enable rslsync.service` and `systemctl start rslsync.service`.
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
