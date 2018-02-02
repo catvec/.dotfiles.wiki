@@ -585,6 +585,9 @@ Install the compiler with `pacman -S solidity`.
 ## Steam
 Install Steam with `pacman -S steam`.
 
+## Discord
+Install Discord with `aura -A discord`.
+
 ## NCDU
 Install NCDU a disk usage visualizer with `pacman -S ncdu`.
 
