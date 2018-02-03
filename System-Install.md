@@ -627,7 +627,8 @@ Then enable and start the `rslsync.service` systemctl unit with `systemctl enabl
 ## Duplcity
 Install Duplicity to backup your files with `pacman -S duplicity`.  
 
-You can then backup you files with `duplicity <source> <target>` where the source files are the files you wish to backup, and the target is were you want to back them up to.  
+You can then backup your files with `duplicity <source> <target>`.  
+Where the source files are the files you wish to backup. And the target is were you want to back them up to.  
 
 To use duplicity with Backblaze B2 type `duplicity <source> b2://<account id>:<application key>@<bucket name>/<path>`.
 
