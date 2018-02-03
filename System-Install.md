@@ -624,6 +624,13 @@ You might want to change the following parameters:
 
 Then enable and start the `rslsync.service` systemctl unit with `systemctl enable rslsync.service` and `systemctl start rslsync.service`.
 
+## Duplcity
+Install Duplicity to backup your files with `pacman -S duplicity`.  
+
+You can then backup you files with `duplicity <source> <target>` where the source files are the files you wish to backup, and the target is were you want to back them up to.  
+
+To use duplicity with Backblaze B2 type `duplicity <source> b2://<account id>:<application key>@<bucket name>/<path>`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
