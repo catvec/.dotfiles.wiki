@@ -632,6 +632,9 @@ Where the source files are the files you wish to backup. And the target is were 
 
 To use duplicity with Backblaze B2 type `duplicity <source> b2://<account id>:<application key>@<bucket name>/<path>`.
 
+## DNS Utils
+Install the DNS Utils package to gain access to tools such as Dig with: `pacman -S dnsutils`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
