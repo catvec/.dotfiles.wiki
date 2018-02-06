@@ -635,6 +635,9 @@ To use duplicity with Backblaze B2 type `duplicity <source> b2://<account id>:<a
 ## DNS Utils
 Install the DNS Utils package to gain access to tools such as Dig with: `pacman -S dnsutils`.
 
+## DigitalOcean Ctl
+Install the DigitalOcean command line interface with `aura -A doctl-bin`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
