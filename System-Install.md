@@ -575,8 +575,18 @@ Install python virtual env with: `pacman -S python-virtualenv`.
 To use VirtualEnv create a directory for the virtual environment. Then create the virtual environment with `virtualenv <dir>`.
 
 ## Jupyter notebook
+Create a virtual environment for Jupyter with virtualenv and complete the following:  
+
 Install Juypter notebook with: `pip install jupyter jupyterlab`.  
 Next start it with `jupyter lab`.
+
+### Bash Kernel
+Install the Jupyter Bash kernel with:  
+
+```
+pip install bash_kernel
+python -m bash_kernel.install
+```
 
 ## Etherium
 Install the client & server with `pacman -S geth`.  
