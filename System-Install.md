@@ -638,6 +638,9 @@ Install the DNS Utils package to gain access to tools such as Dig with: `pacman 
 ## DigitalOcean Ctl
 Install the DigitalOcean command line interface with `aura -A doctl-bin`.
 
+## Doxygen
+Doxygen for documentation generation with `pacman -S doxygen`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
