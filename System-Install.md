@@ -588,6 +588,15 @@ pip install bash_kernel
 python -m bash_kernel.install
 ```
 
+### GNU Plot Kernel
+Install the Jupyter GNUPlot kernel with:
+
+```
+pip install git+https://github.com/has2k1/gnuplot_kernel.git@master
+```  
+
+Note there is a bug with the current gnuplot_kernel pip package. You must install from git.
+
 ## Etherium
 Install the client & server with `pacman -S geth`.  
 Install the compiler with `pacman -S solidity`.
