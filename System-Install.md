@@ -589,11 +589,12 @@ python -m bash_kernel.install
 ```
 
 ### R Kernel
-Install the `r` package with `pacman -S r`.  
+Install the `r` package with `pacman -S r tk`.  
 Then install the Jupyter Kernel by running the following in the R console:
 
 ```
-install.packages(c('repr', 'IRdisplay', 'evaluate', 'crayon', 'pbdZMQ', 'devtools', 'uuid', 'digest'))
+$ R
+install.packages(c('repr', 'IRdisplay', 'evaluate', 'crayon', 'pbdZMQ', 'devtools', 'uuid', 'digest'), repos = "http://cran.us.r-project.org")
 devtools::install_github('IRkernel/IRkernel')
 IRkernel::installspec()
 ```
