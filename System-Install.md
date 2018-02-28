@@ -602,6 +602,8 @@ IRkernel::installspec()
 ```
 
 ### Octave Kernel
+Install Octave by running `pacman -S octave`.  
+
 Install the Octave kernel by running:
 
 ```
