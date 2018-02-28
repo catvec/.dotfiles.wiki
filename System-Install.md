@@ -601,7 +601,7 @@ devtools::install_github('IRkernel/IRkernel')
 IRkernel::installspec()
 ```
 
-### Octabe Kernel
+### Octave Kernel
 Install the Octave kernel by running:
 
 ```
