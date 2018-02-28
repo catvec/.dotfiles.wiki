@@ -589,8 +589,10 @@ python -m bash_kernel.install
 ```
 
 ### R Kernel
-Install the `r` package with `pacman -S r tk`.  
-Then install the Jupyter Kernel by running the following in the R console:
+Install the `r` package with `pacman -S r tk gcc-fortran`.  
+The `tk` and `gcc-fortran` packages are needed by R to install packages.  
+
+Next install the Jupyter Kernel by running the following in the R console:
 
 ```
 $ R
@@ -598,6 +600,16 @@ install.packages(c('repr', 'IRdisplay', 'evaluate', 'crayon', 'pbdZMQ', 'devtool
 devtools::install_github('IRkernel/IRkernel')
 IRkernel::installspec()
 ```
+
+### Octabe Kernel
+Install the Octave kernel by running:
+
+```
+pip install octave_kernel
+ipython console --kernel octave
+```
+
+This installs the R Kernel dependencies. Along with the `igraph` library. To create nice graphs in R.
 
 ## Etherium
 Install the client & server with `pacman -S geth`.  
