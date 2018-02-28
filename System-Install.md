@@ -588,14 +588,15 @@ pip install bash_kernel
 python -m bash_kernel.install
 ```
 
-### GNU Plot Kernel
-Install the Jupyter GNUPlot kernel with:
+### R Kernel
+Install the `r` package with `pacman -S r`.  
+Then install the Jupyter Kernel by running the following in the R console:
 
 ```
-pip install git+https://github.com/has2k1/gnuplot_kernel.git@master
-```  
-
-Note there is a bug with the current gnuplot_kernel pip package. You must install from git.
+install.packages(c('repr', 'IRdisplay', 'evaluate', 'crayon', 'pbdZMQ', 'devtools', 'uuid', 'digest'))
+devtools::install_github('IRkernel/IRkernel')
+IRkernel::installspec()
+```
 
 ## Etherium
 Install the client & server with `pacman -S geth`.  
