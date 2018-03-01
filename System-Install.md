@@ -685,6 +685,9 @@ To easily view font glyphs install the xdf tool with `pacman -S xorg-xfd`.
 ## Hack Font
 Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack`.
 
+## Mongodb
+Install mongodb with `pacman -S mongodb mongodb-tools`.
+
 ## Polybar
 Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
 Install polybar with `aura -A polybar`.  
