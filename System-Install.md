@@ -688,6 +688,18 @@ Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack
 ## Mongodb
 Install mongodb with `pacman -S mongodb mongodb-tools`.
 
+## Fix wireless interface name
+From [this Arch linux page](https://wiki.archlinux.org/index.php/Network_configuration#Change_device_name).  
+
+Add a file named with the contents: 
+
+```
+SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="Your Mac Address", ATTR{dev_id}=="0x0", ATTR{type}=="1", NAME="wlan0"
+```
+Make sure the `ATTR(address)` MAC address of your wireless interface. You can find this in the `ip link show` output.  
+
+
+
 ## Polybar
 Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
 Install polybar with `aura -A polybar`.  
