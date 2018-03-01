@@ -691,7 +691,7 @@ Install mongodb with `pacman -S mongodb mongodb-tools`.
 ## Fix wireless interface name
 From [this Arch linux page](https://wiki.archlinux.org/index.php/Network_configuration#Change_device_name).  
 
-Add a file named with the contents: 
+Add a file named `/etc/udev/rules.d/70-persistent-net.rules` with the contents:  
 
 ```
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="Your Mac Address", ATTR{dev_id}=="0x0", ATTR{type}=="1", NAME="wlan0"
