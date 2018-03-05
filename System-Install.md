@@ -557,7 +557,7 @@ Install wget with `pacman -S wget`.
 ## Record My Desktop
 Install the Record My Desktop screen recorder with: `pacman -S recordmydesktop`.
 
-## Mencoder
+## Memcoder
 Install the mencoder application, used for video encoding, via `pacman -S mencoder`.
 
 ## Sqitch
