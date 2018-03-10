@@ -680,6 +680,9 @@ Doxygen for documentation generation with `pacman -S doxygen`.
 Install HTTPie, a sane http cli client with `pacman -S httpie`.  
 Allows one to make HTTP requests like so `http METHOD URL datakey=datavalue datakey2=datavalue2`.
 
+## Robo Mongo
+Install RoboMongo, a MongoDB UI, with `aura -S robomongo`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
