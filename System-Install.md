@@ -695,6 +695,9 @@ Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack
 ## Mongodb
 Install mongodb with `pacman -S mongodb mongodb-tools`.
 
+## Redis
+Install redis with `pacman -S redis`.
+
 ## Fix wireless interface name
 From [this Arch linux page](https://wiki.archlinux.org/index.php/Network_configuration#Change_device_name).  
 
