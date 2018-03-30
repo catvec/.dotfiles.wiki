@@ -623,6 +623,9 @@ Install Steam with `pacman -S steam`.
 ## Discord
 Install Discord with `aura -A discord`.
 
+## lxappearance
+Install lxappearance for gtk theme management with `pacman -S lxappearance`.
+
 ## NCDU
 Install NCDU a disk usage visualizer with `pacman -S ncdu`.
 
@@ -707,8 +710,6 @@ Add a file named `/etc/udev/rules.d/70-persistent-net.rules` with the contents:
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="Your Mac Address", ATTR{dev_id}=="0x0", ATTR{type}=="1", NAME="wlan0"
 ```
 Make sure the `ATTR(address)` value is the MAC address of your wireless interface. You can find this in the `ip link show` output.  
-
-
 
 ## Polybar
 Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
