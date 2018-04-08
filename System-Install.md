@@ -499,7 +499,8 @@ Next install the Travis CI CLI with `gem install travis`.
 Install the lastpass CLI with `aura -A lastpass-cli`.
 
 ## Backblaze B2 CLI
-Install the Backblaze B2 CLI with `aura -A backblaze-b2`.
+Install Python 2 Pip with `pacman -S python2-pip`.  
+Install the Backblaze B2 CLI with `pip2 install b2`.
 
 ## Spotify
 Install the Spotify app with `aura -A spotify`.
