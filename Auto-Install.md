@@ -5,6 +5,10 @@ The purpose is to make my OS installation completely reproducible.
 This project will most likely get split into a separate repository after the 
 planning phase.  
 
+Possible project names:
+
+- Void Bootstrap
+
 # Table Of Contents
 - [Design](#design)
 - [Modules](#modules)
@@ -23,11 +27,16 @@ following Make targets:
 1. Disk
 	- Partitions
 	- Encryption
+		- Secure Erase
+		- DM Crypt Luks Container
+	- FStab
 2. Linux Install
 	- Network
 	- Mirrors
 	- Locale
-	- Timezone
+	- Time
+		- Timezone
+		- NTP
 	- Hostname
 	- Base
 	- Bootloader
