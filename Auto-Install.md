@@ -24,25 +24,35 @@ following Make targets:
 - `verify`: Verify module has been completed
 
 # Modules
-1. Disk
+- Disk
 	- Partitions
 	- Encryption
 		- Secure Erase
 		- DM Crypt Luks Container
 	- FStab
-2. Linux Install
-	- Network
-	- Mirrors
-	- Locale
-	- Time
-		- Timezone
-		- NTP
-	- Hostname
-	- Base
+- Linux Install
+	- Live Environment Setup
+		- Network
+		- Mirrors
+		- Locale
+		- Time
+			- Timezone
+			- NTP
+	- Base OS
+	- [Chroot]
+	- Accounts
+		- Root password
+		- Personal account
+			- Create
+			- Password
+			- Sudoer
 	- Bootloader
-	- Update firmware
 	- [Reboot]
-3. Shell
+- System Setup
+	- Hostname
+	- Update firmware
+	- Connection manager
+- Shell
 	- Git
 	- Dotfiles
 	- Zsh
@@ -51,24 +61,27 @@ following Make targets:
 	- NVim
 		- Deoplete
 	- [Mosh](https://mosh.org/)
-4. X
-	- X
+- X
+	- X (Perhaps Wayland?)
+	- Xrandr (For multiple screens)
+	- Alacrity
+	- Bspwm
+	- Sxhkd
+	- Compositor (Compton?)
 	- Fonts
 		- Hack
 		- Roboto
 		- Nerd fonts
-	- Alacrity
-	- Bspwm
-	- Sxhkd
+	- Adapta (GTK Theme)
 	- Dmenu
 	- Locker
 	- Polybar
-	- [Some Dock]
-5. Drivers
+	- Some Dock
+- Drivers
 	- Yubikey
 	- Ltunify (Wireless mice)
 	- NTFS
-6. Dev Env
+- Dev Env
 	- Languages
 		- Go
 		- Godebug
@@ -81,13 +94,20 @@ following Make targets:
 			- NDK
 			- SDK
 		- Flutter
+		- LaTeX
 	- Tools
+		- GPG
 		- Rkt
 		- GCloud CLI
 		- DNSUtils
 		- HTTPie
 		- Drone CLI
-7. Applications
+	- Setup
+		- New SSH Key
+			- Generate
+			- Add to SSH agent
+		- Restore GPG Key
+- Applications
 	- Utils
 		- Wget
 		- Recordmydesktop
@@ -96,8 +116,11 @@ following Make targets:
 		- Aspell (spell checker)
 		- NCDU (disk usage)
 		- Jq
+		- File manager (Thunar?)
 	- Full Apps
 		- Firefox
+			- Install
+			- Set Default
 		- Spotify
 		- Keybase
 		- Signal
