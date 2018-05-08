@@ -128,3 +128,4 @@ following Make targets:
 		- Whatsapp
 		- Jupyter Lab
 		- Discord
+                - WeeChat
