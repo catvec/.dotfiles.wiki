@@ -401,7 +401,7 @@ Then run `keybase login` and `keybase pgp select` to login and import your publi
 
 ### Revoking an old key
 If you would like to revoke can old key then publish your revocation key to any key servers you published the original key to. For GitHub simply remove the key.  
-
+https://news.ycombinator.com/
 For keybase.io click the "Edit > Revoke key" menu option and run the command it tells you to.
 
 ## Setup development environment
@@ -686,6 +686,28 @@ Allows one to make HTTP requests like so `http METHOD URL datakey=datavalue data
 
 ## Robo Mongo
 Install RoboMongo, a MongoDB UI, with `aura -S robomongo`.
+
+## Weechat
+[Weechat](http://weechat.org/) is a terminal chat application.  
+
+Install it with `pacman -S weechat`.
+
+### Bitlbee
+Bitlbee is local IRC server that provides numerous extra useful features. It can be used with Weechat.  
+
+Install it with `pacman -S libotr bitlbee`.  
+Then enable and start the bitlbee service:
+
+```
+systemctl enable bitlbee
+systemctl start bitlbee
+systemctl status bitlbee
+```
+
+### Bitlbee Facebook
+Install the Bitlbee Facebook extension, which allows you to use Facebook Messenger over IRC.
+
+Install with `aura -A bitlbee-facebook`.
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
