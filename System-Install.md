@@ -709,14 +709,6 @@ Install the Bitlbee Facebook extension, which allows you to use Facebook Messeng
 
 Install with `aura -A bitlbee-facebook`.
 
-# Theming
-This section describes how to setup the Arch Linux environment to look pleasing. 
-
-## Font tool xdf
-To easily view font glyphs install the xdf tool with `pacman -S xorg-xfd`.  
-
-## Hack Font
-Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack`.
 
 ## Mongodb
 Install mongodb with `pacman -S mongodb mongodb-tools`.
@@ -732,7 +724,23 @@ Add a file named `/etc/udev/rules.d/70-persistent-net.rules` with the contents:
 ```
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="Your Mac Address", ATTR{dev_id}=="0x0", ATTR{type}=="1", NAME="wlan0"
 ```
-Make sure the `ATTR(address)` value is the MAC address of your wireless interface. You can find this in the `ip link show` output.  
+Make sure the `ATTR(address)` value is the MAC address of your wireless interface. You can find this in the `ip link show` output.
+
+## DOS File Tools
+[Steps sourced from this blog post](https://www.garron.me/en/go2linux/mkfs-vfat-and-mkfs-ntfs-arch-linux.html)  
+Install `dosfstools` to get access to the `mkfs.vfat` utility, which will be used to format Raspberry PI SD cards.  
+
+With the command `pacman -S dosfstools`.  
+
+
+# Theming
+This section describes how to setup the Arch Linux environment to look pleasing. 
+
+## Font tool xdf
+To easily view font glyphs install the xdf tool with `pacman -S xorg-xfd`.  
+
+## Hack Font
+Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack`.  
 
 ## Polybar
 Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
