@@ -732,6 +732,9 @@ Install `dosfstools` to get access to the `mkfs.vfat` utility, which will be use
 
 With the command `pacman -S dosfstools`.  
 
+## GDB
+Install the GNU debugger tools with `pacman -S gdb`.
+
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
