@@ -738,6 +738,11 @@ Install the GNU debugger tools with `pacman -S gdb`.
 ## WhoIs
 Install the whois utility to retrieve information about a domain: `pacman -S whois`.
 
+## AWS
+Install the AWS cli via: `pip install awscli`.  
+
+Next run `aws configure` and enter your account information.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
