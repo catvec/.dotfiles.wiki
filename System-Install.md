@@ -749,10 +749,10 @@ Install the [Flutter](https://flutter.io) mobile development framework with `aur
 Then create a Flutter user group so normal users can access the Flutter directory:
 
 ```
-groupadd flutterusers
-gpasswd -a <user> flutterusers
-chown -R :flutterusers /opt/flutter
-chmod -R g+w /opt/flutter
+sudo groupadd flutterusers
+sudo gpasswd -a <user> flutterusers
+sudo chown -R :flutterusers /opt/flutter
+sudo chmod -R g+w /opt/flutter
 ```
 
 Then to login to this group in your terminal: `newgrp flutterusers`.
