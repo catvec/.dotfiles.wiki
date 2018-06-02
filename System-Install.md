@@ -529,7 +529,7 @@ To develop Android apps a couple steps must be completed. All of which where tak
 
 - Enable pacman multilib repository:
   Edit the `/etc/pacman.conf` and uncomment the `[multilib]` line, and the line following
-- Install the Android packafges with `aura -A android-platform android-sdk android-sdk-platform-tools android-sdk-build-tools android-support android-support-repository android-ndk android-emulator android-studio`
+- Install the Android packafges with `aura -A android-platform android-sdk android-sdk-platform-tools android-sdk-build-tools android-support android-support-repository android-ndk android-emulator`
 - Create an sdk user linux group with `groupadd sdkusers`
 - Add your current user to this group with `gpasswd -a <user> sdkusers`
 - Give the sdkusers group access to the Android sdk with:
