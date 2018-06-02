@@ -743,6 +743,20 @@ Install the AWS cli via: `pip install awscli`.
 
 Next run `aws configure` and enter your account information.
 
+## Flutter
+Install the [Flutter](https://flutter.io) mobile development framework with `aura -A flutter`.  
+
+Then create a Flutter user group so normal users can access the Flutter directory:
+
+```
+groupadd flutterusers
+gpasswd -a <user> flutterusers
+chown -R :flutterusers /opt/flutter
+chmod -R g+w /opt/flutter
+```
+
+Then to login to this group in your terminal: `newgrp flutterusers`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
