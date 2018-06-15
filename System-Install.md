@@ -450,6 +450,15 @@ A reboot may be required.
 ## Install Rkt
 Install rkt with `pacman -S rkt acbuild`.
 
+## GRPC
+Steps were partially sourced from the [GRPC Go getting started guide](https://grpc.io/docs/quickstart/go.html).  
+
+Install [GRPC](https://grpc.io) by completing the following steps:
+
+1. Install Protobuffers tool with `pacman -S protobuf`  
+2. Install the Protobuffers Go library with `go get -u github.com/golang/protobuf/protoc-gen-go`  
+3. Install the GRPC Go library with `go get -u google.golang.org/grpc`
+
 ## Redis CLI
 Install Redis and the Redis CLI with `pacman -S redis`.
 
