@@ -766,6 +766,9 @@ sudo chmod -R g+w /opt/flutter
 
 Then to login to this group in your terminal: `newgrp flutterusers`.
 
+## Wire Guard
+Install the Wire Guard VPN by running: `pacman -S wireguard-tools linux-header`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
