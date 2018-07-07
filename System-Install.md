@@ -769,6 +769,9 @@ Then to login to this group in your terminal: `newgrp flutterusers`.
 ## Wire Guard
 Install the Wire Guard VPN by running: `pacman -S wireguard-tools linux-header`.
 
+## INotify Tools
+Install Inotify Tools to run commands when files change with `pacman -S inotify-tools`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
