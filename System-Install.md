@@ -773,7 +773,16 @@ Install the Wire Guard VPN by running: `pacman -S wireguard-tools linux-header`.
 Install Inotify Tools to run commands when files change with `pacman -S inotify-tools`.
 
 ## Dart Lang
-Install the [Dart](https://dartlang.org) programming language by running `pacman -S dart`.
+Install the [Dart](https://dartlang.org) programming language by running `pacman -S dart`.  
+
+Then install Dart web development tools by running:  
+
+```
+pub global activate webdev
+pub global activate stagehand
+```
+
+The 2 commands above were sources from the [Dart Webdev getting started guide](https://webdev.dartlang.org/guides/get-started#3-get-webstorm-or-cli-tools).
 
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
