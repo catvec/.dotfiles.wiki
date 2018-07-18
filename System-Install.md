@@ -773,7 +773,7 @@ Install the Wire Guard VPN by running: `pacman -S wireguard-tools linux-header`.
 Install Inotify Tools to run commands when files change with `pacman -S inotify-tools`.
 
 ## Dart Lang
-Install the [Dart](https://dartlang.org) programming language by running `pacman -S dart`.  
+Install the [Dart](https://dartlang.org) programming language by running `aura -A dart-sdk-dev`.  
 
 Then install Dart web development tools by running:  
 
