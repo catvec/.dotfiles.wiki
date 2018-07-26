@@ -325,7 +325,13 @@ To mirror displays run `xrandr --output <secondary display name --same-as <prima
 
 ## Install bspwm
 Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
-Create an `~/.xinitrc` file with the contents `exec bspwm`
+
+Enable the Sxhkd service by running:
+
+```
+systemctl --user enable sxhkd.service
+systemctl --user start sxhkd.service
+```
 
 ## Install Compton
 Install Compton with `pacman -S compoton`.
