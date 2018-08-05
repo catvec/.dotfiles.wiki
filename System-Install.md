@@ -790,6 +790,11 @@ pub global activate stagehand
 
 The 2 commands above were sources from the [Dart Webdev getting started guide](https://webdev.dartlang.org/guides/get-started#3-get-webstorm-or-cli-tools).
 
+## Apache Tools
+Install the Apache tools package: `aura -A apache-tools`.  
+
+This will give you access to `ab`, Apache's load tool.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
