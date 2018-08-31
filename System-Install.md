@@ -795,6 +795,9 @@ Install the Apache tools package: `aura -A apache-tools`.
 
 This will give you access to `ab`, Apache's load tool.
 
+## Netcat
+Install Netcat: `pacman -S gnu-netcat`
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
