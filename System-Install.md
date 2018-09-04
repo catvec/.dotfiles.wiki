@@ -798,6 +798,9 @@ This will give you access to `ab`, Apache's load tool.
 ## Netcat
 Install Netcat: `pacman -S gnu-netcat`
 
+## Vagrant
+Install Vagrant: `pacman -S vagrant`
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
