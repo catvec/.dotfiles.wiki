@@ -323,8 +323,8 @@ To extend displays run `xrandr --output <secondary display name> --{above,below,
 
 To mirror displays run `xrandr --output <secondary display name --same-as <primary display name>`
 
-## Install bspwm
-Install the bspwm and sxhkd packages with `pacman -S bspwm sxhkd`.  
+## Install i3
+Install the i3 package with `pacman -S i3`.  
 
 ## Install Compton
 Install Compton with `pacman -S compoton`.
@@ -805,7 +805,7 @@ Install the [Hack Font](http://sourcefoundry.org/hack/) with `pacman -S ttf-hack
 
 ## Polybar
 Install wireless_tools, so polybar can get wifi information, with `pacman -S wireless_tools`.  
-Install polybar with `aura -A polybar`.  
+Install polybar with `aura -A polybar-git`.  
 Install the Font Awesome font with `aura -A ttf-font-awesome`.  
 Install the Material Icons Font with `aura -A ttf-material-icons`.  
 Install the Siji font with `aura -A siji-git`.  
