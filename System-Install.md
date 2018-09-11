@@ -589,6 +589,13 @@ Create a virtual environment for Jupyter with virtualenv and complete the follow
 Install Juypter notebook with: `pip install jupyter jupyterlab`.  
 Next start it with `jupyter lab`.
 
+### Spell Check
+Install a spell check extension for Jupyter lab:
+
+```
+sudo jupyter labextension install @ijmbarr/jupyterlab_spellchecker
+```
+
 ### Bash Kernel
 Install the Jupyter Bash kernel with:  
 
