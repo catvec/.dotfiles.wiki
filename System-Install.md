@@ -798,6 +798,16 @@ Install Netcat: `pacman -S gnu-netcat`
 ## Vagrant
 Install Vagrant: `pacman -S vagrant`
 
+## Rust
+Install Rust: `pacman -S rustup`.  
+
+Then run:
+
+```
+rustup update
+rustup install stable
+```
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
