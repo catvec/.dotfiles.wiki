@@ -806,6 +806,7 @@ Then run:
 ```
 rustup update
 rustup install stable
+rustup default stable
 ```
 
 # Theming
