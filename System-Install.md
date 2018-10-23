@@ -812,6 +812,9 @@ rustup default stable
 ## Subversion
 Install subversion: `pacman -S subversion`.
 
+## NMap
+Install network map: `pacman -S nmap`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
