@@ -484,6 +484,15 @@ mv istio-* /opt/istio
 
 The `/opt/istio/bin` directory is already added to the path in the Zsh profile.
 
+## Linkerd
+Install [Linkerd](https://linkerd.io) by running:
+
+```
+curl -sL https://run.linkerd.io/install | sh
+```
+
+The Linkerd bin directory (`~/.linkerd2`) is already added to the path in the Zsh profile.
+
 ## Zoom Conference
 Install zoom conference with `aura -A zoom`
 
