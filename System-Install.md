@@ -467,6 +467,23 @@ Then install kubectl with `gcloud components install kubectl`.
 
 Finally install Helm with `aura -A kubernetes-helm`.
 
+## Istio Client
+Install the [Istio](https://istio.io) client.
+
+First download the latest release:
+
+```
+curl -L https://git.io/getLatestIstio | sh -
+```
+
+Next move the Istio directory to `/opt/istio`
+
+```
+mv istio-* /opt/istio
+```
+
+The `/opt/istio/bin` directory is already added to the path in the Zsh profile.
+
 ## Zoom Conference
 Install zoom conference with `aura -A zoom`
 
