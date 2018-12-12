@@ -465,7 +465,8 @@ Install Redis and the Redis CLI with `pacman -S redis`.
 Install the GCloud CLI with `aura -A google-cloud-sdk`.  
 Then install kubectl with `gcloud components install kubectl`.  
 
-Finally install Helm with `aura -A kubernetes-helm`.
+Then install [Helm](https://helm.sh) with `aura -A kubernetes-helm`.  
+Finally install [Draft](https://draft.sh) with `aura -A draft`.
 
 ## Istio Client
 Install the [Istio](https://istio.io) client.
