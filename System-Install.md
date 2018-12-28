@@ -842,6 +842,9 @@ Install subversion: `pacman -S subversion`.
 ## NMap
 Install network map: `pacman -S nmap`.
 
+## LNav
+Install lnav with: `aura -A lnav`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
