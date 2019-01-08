@@ -845,6 +845,9 @@ Install network map: `pacman -S nmap`.
 ## LNav
 Install lnav with: `aura -A lnav`.
 
+## Expect
+Install expect with: `pacman -S expect`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
