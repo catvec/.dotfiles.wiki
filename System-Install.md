@@ -307,6 +307,11 @@ Install the [scripts](https://github.com/Noah-Huppert/scripts) repository with `
 
 Follow [the scripts instructions to setup the `bklight` script](https://github.com/Noah-Huppert/scripts#bklight). This will allow you to invoke the `bklight` script without entering your password.
 
+Install the [private scripts](https://github.com/Noah-Huppert/private-scripts) repository with `git clone git@github.com:Noah-Huppert/private-scripts.git`.  
+
+This is a separate set of utility scripts which contain private information such as email addresses.  
+Following the [private scripts setup instructions](https://github.com/Noah-Huppert/private-scripts#setup).
+
 ## Install Xorg
 With `pacman -S xorg-server xorg-xinit xorg-xev`.  
 Xev is a nice little program which shows keycodes as they are entered. Use these codes in sxhkd configuration. 
