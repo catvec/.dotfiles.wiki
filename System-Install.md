@@ -853,6 +853,14 @@ Install lnav with: `aura -A lnav`.
 ## Expect
 Install expect with: `pacman -S expect`.
 
+## JP
+Install jp by running:
+
+```
+go get github.com/jmespath/jp
+go install github.com/jmespath/jp
+```
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
