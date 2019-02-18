@@ -861,6 +861,17 @@ go get github.com/jmespath/jp
 go install github.com/jmespath/jp
 ```
 
+## DJVU
+Steps sourced from [DJVU Arch Linux Wiki Page](https://wiki.archlinux.org/index.php/PDF,_PS_and_DjVu#DjVu_tools).  
+
+Install djvu file tools: `pacman -S djvulibre`
+
+Use the `ddjvu` tool to convert `djvu` files to PDFs:
+
+```
+ddjvu --format=pdf inputfile.djvu ouputfile.pdf
+```
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
