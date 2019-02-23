@@ -872,6 +872,9 @@ Use the `ddjvu` tool to convert `djvu` files to PDFs:
 ddjvu --format=pdf inputfile.djvu ouputfile.pdf
 ```
 
+## Blender
+Install blender: `pacman -S blender`.
+
 # Theming
 This section describes how to setup the Arch Linux environment to look pleasing. 
 
