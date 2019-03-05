@@ -340,6 +340,10 @@ Instal Dmenu, a program launcher with `pacman -S dmenu`.
 ## Install locker
 Install i3lock with `pacman -S i3lock`.
 
+## Install Dunst
+Install dunst with `pacman -S dunst`.   
+Dunst is a notification manager, it displays notifications send with `notify-send`.
+
 ## Install xdo
 Install xdo, a utility used to modify xwindows with `sudo -S xdo`.
 
