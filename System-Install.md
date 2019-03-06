@@ -806,7 +806,7 @@ sudo chmod -R g+w /opt/flutter
 Then to login to this group in your terminal: `newgrp flutterusers`.
 
 ## Wire Guard
-Install the Wire Guard VPN by running: `pacman -S wireguard-tools linux-header`.
+Install the Wire Guard VPN by running: `pacman -S wireguard-tools linux-header wireguard-arch`.
 
 ## INotify Tools
 Install Inotify Tools to run commands when files change with `pacman -S inotify-tools`.
