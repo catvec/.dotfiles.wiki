@@ -344,8 +344,8 @@ Install i3lock with `pacman -S i3lock`.
 Install dunst with `pacman -S dunst`.   
 Dunst is a notification manager, it displays notifications send with `notify-send`.
 
-## Install xdo
-Install xdo, a utility used to modify xwindows with `sudo -S xdo`.
+## Install X tools
+Install xdo and xdotool, utilities used to modify xwindows with `sudo -S xdo xdotool`.  
 
 ## Set background
 Use a program called feh to set your desktop background. Install it with `pacman -S feh`.  
